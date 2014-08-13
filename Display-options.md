@@ -1,8 +1,5 @@
-## Display options
-
-When calling any of the `show()` methods allowing `options`, the following are those available:
-
 ### User configurable
+When calling any of the `show()` methods allowing `options`, the following are those available for the user to set and combine.
 
 | Name                    | Type            | Description
 |:----------------------- |:---------------:|:------------
@@ -27,6 +24,10 @@ When calling any of the `show()` methods allowing `options`, the following are t
 | userPwdConnectionName   | [String]        | When multiple database connections enabled force `signin`/`signup`/`reset` to the one described here. If not provided, defaultto the first on list of connections. Shall be renamed to just `forceDatabase`. |
 
 ### Internally resolved
+
+The following are all internal options. The only reason to be listed here is to have a full documentation for the options object.
+
+> Note: Passing any of the following to the `options` object will be overridden by `Auth0Lock`s options manager. Do not attempt to modify these... it won't happen.
 
 | Name                    | Type            | Description
 |:----------------------- |:---------------:|:------------
