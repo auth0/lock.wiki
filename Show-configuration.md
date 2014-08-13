@@ -1,5 +1,6 @@
 ### User configurable
-When calling any of the `show()` methods allowing `options`, the following are those available for the user to set and combine.
+
+When calling any of the `.show[Signin|Signup|Reset]()` methods allowing `options`, the following are those available for the user to set and combine.
 
 | Name                    | Type            | Description
 |:----------------------- |:---------------:|:------------
