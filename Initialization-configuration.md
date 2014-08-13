@@ -1,8 +1,6 @@
 ## Initialization options and parameters
 
-### `new Auth0Lock(clientID, domain[, options])`
-
-Initialize `Auth0Lock` for `clientID` and account `domain` combination. Also allow for `options` to be passed to configure `auth0-js` lib dependency.
+> Note: All the following refer to the options and parameters used when calling `new Auth0Lock(clientID, domain[, options])`.
 
 #### Required parameters
 
