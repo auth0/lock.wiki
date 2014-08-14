@@ -1,6 +1,6 @@
-In order to process a release for a new version of the `Auth0Lock`, the following steps need to be executed in order.
+To release a new version of the `Auth0Lock`, the following steps need to be executed in order:
 
-```
+```bash
 # STEP 1 (optional): Clean and update dependencies.
 # Note: next step will warn for outdated dependencies.
 
