@@ -9,7 +9,6 @@ var lock = new Auth0Lock(clientID, domain);
 var lock = new Auth0Lock(clientID, domain, options);
 ```
 
-### Options
 #### Required parameters
 
 | Name                    | Type            | Description
