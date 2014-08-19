@@ -1,7 +1,15 @@
 ## Initialization options and parameters
 
-> Note: All the following refer to the options and parameters used when calling `new Auth0Lock(clientID, domain[, options])`.
+### Initialization
+```javascript
+// Initialize with clientID and domain
+var lock = new Auth0Lock(clientID, domain);
 
+// Initialize with options
+var lock = new Auth0Lock(clientID, domain, options);
+```
+
+### Options
 #### Required parameters
 
 | Name                    | Type            | Description
@@ -18,3 +26,5 @@
 | forceJSONP              | [Boolean]       | Force JSONP requests for all `auth0-js` instance requests. Default is `false`
 | cdn                     | [String]        | Use as CDN base url. Defaults to `domain` if it doesn't equal `*.auth0.com`
 | assetsUrl               | [String]        | Use as assets base url. Defaults to `domain` if it doesn't equal `*.auth0.com`
+
+### Use cases
