@@ -1,10 +1,40 @@
-### User configurable
+## User configurable options
 
-When calling any of the `.show[Signin|Signup|Reset]()` methods allowing `options`, the following are those available for the user to set and combine.
+```js
+var lock = new Auth0Lock('clientID', 'account.auth0.com');
+
+lock.show(options);
+lock.showSignin(options);
+lock.showSignup(options);
+lock.showReset(options);
+```
+
+### connections {Array}
+Array of enabled connections that will be used for the `signin|signup|reset` actions. Defaults to all enabled connections.
+
+```js
+// The following will only display
+// username and password signin form
+lock.show({
+  connections: ['Username-Password-Database-Connection']
+});
+
+// ... social connections only
+lock.show({
+  connections: ['twitter', 'facebook', 'linkedin']
+});
+
+// ... enterprise connections only
+lock.show({
+  connections: ['qraftlabs.com']
+});
+```
+
+![][connections-image]
+
 
 | Name                    | Type            | Description
 |:----------------------- |:---------------:|:------------
-| connections             | [Array]         | Filter configured connections for the Auth0's application by `connections` list.
 | container               | [String]        | Element's id to insert the widget in DOM.
 | dict                    | [String|Object] | Supported language alias ( eg: `es`|`it`|`pt`) or dictionary object with [supported](https://github.com/auth0/lock/blob/mastei18n/en.json) keys. Defaults to `en`.
 | disableSignupAction     | [Boolean]       | Force hide signup button action. Defaults to `false` on `.show`, and `true` on every other `.show*()` action.
@@ -33,3 +63,6 @@ The following are all internal options. The only reason to be listed here is to 
 | Name                    | Type            | Description
 |:----------------------- |:---------------:|:------------
 | popupCallback           | [Function]      | Internally setted from `callback` parameter.
+
+
+[connections-image]: https://cloudup.com/cSCl8cQKylM+
