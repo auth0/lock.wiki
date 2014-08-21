@@ -65,11 +65,12 @@ lock.show({
   dict: {
     signin: {
       title: "Login me in",
-      placeholderText: "something@youremail.com"
+      emailPlaceholder: "something@youremail.com"
     }
   }
 });
 ```
+![][dict-image]
 
 ### disableSignupAction {Boolean}
 
@@ -294,4 +295,5 @@ Internally setted from `callback` parameter
 
 
 [connections-image]: https://cloudup.com/c5lcry6Cj9C+
+[dict-image]: https://cloudup.com/cfQWrtVACO3+
 [i18n-link]: https://github.com/auth0/lock/tree/master/i18n
