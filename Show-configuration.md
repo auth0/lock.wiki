@@ -83,6 +83,8 @@ lock.show({
 });
 ```
 
+![][disablesignup-image]
+
 ### signupLink {String}
 
 Set `signup` button action link to `signupLink`. When set, forces `disableSignupAction` to `false`.
@@ -296,4 +298,5 @@ Internally setted from `callback` parameter
 
 [connections-image]: https://cloudup.com/c5lcry6Cj9C+
 [dict-image]: https://cloudup.com/cfQWrtVACO3+
+[disablesignup-image]: https://cloudup.com/cdHWtzNrCAi+
 [i18n-link]: https://github.com/auth0/lock/tree/master/i18n
