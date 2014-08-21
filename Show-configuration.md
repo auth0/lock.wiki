@@ -141,6 +141,8 @@ lock.show({
 });
 ```
 
+![][popup-image]
+
 ### popupOptions {Object}
 
 Options for the `window.open` parameters.
@@ -305,4 +307,5 @@ Internally setted from `callback` parameter
 [disablereset-image]: https://cloudup.com/cnolm6HqGMq+
 [username-image]: https://cloudup.com/cYAiKnsV_EQ+
 [socialbuttons-image]: https://cloudup.com/cMsyrifz46s+
+[popup-image]: https://cloudup.com/cY08amfJ1yh+
 [i18n-link]: https://github.com/auth0/lock/tree/master/i18n
