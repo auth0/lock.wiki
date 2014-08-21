@@ -32,7 +32,24 @@ lock.show({
 
 ![][connections-image]
 
+### container {String}
 
+The `id` of the `NodeElement` where the widget will be contained in `DOM`.
+
+
+```html
+<div id="login"></div>
+
+<script>
+  // initialize
+  var lock = new Lock('xxxxxx', '<account>.auth0.com');
+  // render in `login` container
+  lock.show({
+    container: 'login'
+  })
+
+</script>
+```
 | Name                    | Type            | Description
 |:----------------------- |:---------------:|:------------
 | container               | [String]        | Element's id to insert the widget in DOM.
@@ -65,4 +82,4 @@ The following are all internal options. The only reason to be listed here is to 
 | popupCallback           | [Function]      | Internally setted from `callback` parameter.
 
 
-[connections-image]: https://cloudup.com/cSCl8cQKylM+
+[connections-image]: https://cloudup.com/c5lcry6Cj9C+
