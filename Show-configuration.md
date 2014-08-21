@@ -50,9 +50,30 @@ The `id` of the `NodeElement` where the widget will be contained in `DOM`.
 
 </script>
 ```
+
+### dict {String|Object}
+`dict` is a string matching the language (`'en'`, `'es'`, `'it'`, [etc.][i18n-link]) or object containing all your customized text labels.
+
+```
+// select a supported language
+lock.show({
+  dict: 'es'
+});
+
+// or customize the text labels yourself
+lock.show({
+  dict: {
+    signin: {
+      title: "Login me in",
+      placeholderText: "something@youremail.com"
+    }
+  }
+});
+```
+
+
 | Name                    | Type            | Description
 |:----------------------- |:---------------:|:------------
-| container               | [String]        | Element's id to insert the widget in DOM.
 | dict                    | [String|Object] | Supported language alias ( eg: `es`|`it`|`pt`) or dictionary object with [supported](https://github.com/auth0/lock/blob/mastei18n/en.json) keys. Defaults to `en`.
 | disableSignupAction     | [Boolean]       | Force hide signup button action. Defaults to `false` on `.show`, and `true` on every other `.show*()` action.
 | signupLink              | [String]        | Set `signup` button action link to `signupLink`. When set, forces `disableSignupAction` to `false`.
@@ -83,3 +104,4 @@ The following are all internal options. The only reason to be listed here is to 
 
 
 [connections-image]: https://cloudup.com/c5lcry6Cj9C+
+[i18n-link]: https://github.com/auth0/lock/tree/master/i18n
