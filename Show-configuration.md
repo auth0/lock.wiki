@@ -200,25 +200,24 @@ lock.show({
 });
 ```
 
-### enableADRealmDiscovery {Boolean}
+### kerberosLogin {Boolean}
 
-Enable the Realm Discovery for `AD`, `LDAP` connections. Defaults to `true`
+Allows for Realm discovery by `AD`, `LDAP` connections. Defaults to `true`.
 
 ```js
-// AD|LDAP Realm Discovery enabled by default
+// AD|LDAP Realm discovery enabled by default
 lock.show();
 
-// disable Realm Discovery to force
+// disable Realm discovery to force
 // input of credentials
 lock.show({
-  enableADRealmDiscovery: false
+  kerberosLogin: false
 });
 ```
 
-### username_style {String}
+### usernameStyle {String}
 
 Set `username` input `type` to either `username` or `email`. Defaults to `email`.
-> Shall be renamed to `usernameStyle` instead.
 
 ```js
 // email as default username style
@@ -226,7 +225,7 @@ lock.show();
 
 // force `username` input style
 lock.show({
-  username_style: 'username'
+  usernameStyle: 'username'
 });
 ```
 
