@@ -36,22 +36,22 @@ lock.show({
 
 The `id` of the `NodeElement` where the widget will be contained in `DOM`.
 
-
 ```html
 <div id="login"></div>
 
 <script>
   // initialize
   var lock = new Lock('xxxxxx', '<account>.auth0.com');
+
   // render in `login` container
   lock.show({
     container: 'login'
-  })
-
+  });
 </script>
 ```
 
 ### dict {String|Object}
+
 `dict` is a string matching the language (`'en'`, `'es'`, `'it'`, [etc.][i18n-link]) or object containing all your customized text labels.
 
 ```js
@@ -255,7 +255,8 @@ lock.show({
 
 ### userPwdConnectionName {String}
 
-When multiple database connections enabled force `signin`/`signup`/`reset` to the one described here. Defaults to the first on list of connections. Shall be renamed to just `forceDatabase`.
+When multiple Database/AD-LDAP connections, specify which one should be used with the Email/Password fields. Defaults to the first Database connection found (if exists) or the first AD-LDAP connection found.
+> Shall be renamed to just `forceDatabase`.
 
 ```js
 // defaults to the first configured
