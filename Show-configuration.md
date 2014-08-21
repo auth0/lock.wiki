@@ -100,7 +100,7 @@ Force hide reset button action. Defaults to `false` on `.show`, and `true` on ev
 ```js
 // 
 lock.show({
-  disableSignupAction: true
+  disableResetAction: true
 });
 ```
 
@@ -111,7 +111,7 @@ Set `reset` button action link to `forgotLink`. When set, forces `disableResetAc
 ```js
 // 
 lock.show({
-  resetLink: 'https://yoursite.com/signup'
+  resetLink: 'https://yoursite.com/reset-password'
 });
 ```
 
@@ -120,7 +120,9 @@ lock.show({
 Resolves whether focus or not the *email|username* input when shown. Defaults to `false` when mobile or embedded mode, `true` in other cases.
 
 ```js
-lock.show()
+lock.show({
+  focusInput: false
+});
 ```
 
 ### popup {Boolean}
@@ -128,7 +130,9 @@ lock.show()
 Enable popup mode. Defaults to `false`. When a `callback` is provided it's set to `true` and enables `no-redirect` mode fosigning in.
 
 ```js
-lock.show()
+lock.show({
+  popup: true
+});
 ```
 
 ### popupOptions {Object}
@@ -136,62 +140,142 @@ lock.show()
 Options for the `window.open` parameters.
 
 ```js
-lock.show();
+lock.show({
+  popup: true,
+  popupOptions: { width: 500, height: 600 }
+});
 ```
 
 ### extraParameters {Object}
 
 List of parameters for `auth0.js` API call request.
 
+```js
+lock.show({
+  extraParameters: {
+    offline_mode: true
+  }
+})
+```
+
 ### sso {Boolean}
 
 Sets a cookie used for single sign on. This only applies to Database Connections when using `popup: true`. The cookie will bused later to show the "Last time you signed in with ..."
 
 ```js
-lock.show();
+lock.show({
+  sso: true
+});
 ```
+
 ### closable {Boolean}
 
 Enable/disable closable feature when not embeded in DOM. Defaults to `true`.
 
 ```js
-lock.show();
+// disable the X action on the widget when displayed as a modal.
+lock.show({
+  closable: false
+});
 ```
 
 ### rememberLastLogin {Boolean}
 
-Ask for SSO data and enable **last time you signed in with[...]** message. Defaults to `true`.
+Request for SSO data and enable **Last time you signed in with[...]** message. Defaults to `true`.
 
 ```js
+// rememberLastLogin is enabled by default
 lock.show();
+
+// and this way you can disable it
+// to force for input credentials
+lock.show({
+  rememberLastLogin: false
+});
 ```
 
 ### enableADRealmDiscovery {Boolean}
 
+Enable the Realm Discovery for `AD`, `LDAP` connections. Defaults to `true`
 
 ```js
+// AD|LDAP Realm Discovery enabled by default
 lock.show();
+
+// disable Realm Discovery to force
+// input of credentials
+lock.show({
+  enableADRealmDiscovery: false
+});
 ```
 
 ### username_style {String}
 
 Set `username` input `type` to either `username` or `email`. Defaults to `email`.
+> Shall be renamed to `usernameStyle` instead.
 
 ```js
+// email as default username style
 lock.show();
+
+// force `username` input style
+lock.show({
+  username_style: 'username'
+});
 ```
 
 ### title {String}
 
 Set widget's heading to `title`.
 
+```js
+lock.show({
+  title: "Some cool title!"
+});
+```
+
 ### socialBigButtons {Boolean}
 
-Force large social buttons insted of icons. Defaults to `true` for less than 4, and `false` for more than 3.
+Force large/small social buttons. Defaults to `true` for less than 4, and `false` for more than 3. Setting this value will override defaults.
+
+```js
+// Let Auth0Lock resolve the sizes
+lock.show();
+
+// force big buttons always
+lock.show({
+  socialBigButtons: true
+});
+
+// force small icons always
+lock.show({
+  socialBigButtons: false
+});
+```
 
 ### userPwdConnectionName {String}
 
-When multiple database connections enabled force `signin`/`signup`/`reset` to the one described here. If not provided, defaultto the first on list of connections. Shall be renamed to just `forceDatabase`. |
+When multiple database connections enabled force `signin`/`signup`/`reset` to the one described here. Defaults to the first on list of connections. Shall be renamed to just `forceDatabase`.
+
+```js
+// defaults to the first configured
+// database connection in Auth0's dashboard
+// configured are `production-database`,
+// `staging-database` and `test-database`
+lock.show();
+
+// defaults to the first on the list
+// of provided database connections
+lock.show({
+  // `production-database` not listed
+  connections: ['staging-database', 'test-database']
+});
+
+// force `test-database`
+lock.show({
+  userPwdConnectionName: 'test-database'
+});
+```
 
 ## Internally resolved
 
