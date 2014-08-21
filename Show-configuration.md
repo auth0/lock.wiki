@@ -229,16 +229,6 @@ lock.show({
 });
 ```
 
-### title {String}
-
-Set widget's heading to `title`.
-
-```js
-lock.show({
-  title: "Some cool title!"
-});
-```
-
 ### socialBigButtons {Boolean}
 
 Force large/small social buttons. Defaults to `true` for less than 4, and `false` for more than 3. Setting this value will override defaults.
