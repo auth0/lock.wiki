@@ -107,6 +107,8 @@ lock.show({
 });
 ```
 
+![][disablereset-image]
+
 ### resetLink {String}
 
 Set `reset` button action link to `forgotLink`. When set, forces `disableResetAction` to `false`.
@@ -299,4 +301,5 @@ Internally setted from `callback` parameter
 [connections-image]: https://cloudup.com/c5lcry6Cj9C+
 [dict-image]: https://cloudup.com/cfQWrtVACO3+
 [disablesignup-image]: https://cloudup.com/cdHWtzNrCAi+
+[disablereset-image]: https://cloudup.com/cnolm6HqGMq+
 [i18n-link]: https://github.com/auth0/lock/tree/master/i18n
