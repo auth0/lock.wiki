@@ -1,4 +1,5 @@
 ## User configurable options
+The **Auth0Lock** can be customized through the `options` parameter sent to the `.show()` methods.
 
 ```js
 var lock = new Auth0Lock('clientID', 'account.auth0.com');
@@ -229,24 +230,35 @@ lock.show({
 });
 ```
 
+![][username-image]
+
 ### socialBigButtons {Boolean}
 
-Force large/small social buttons. Defaults to `true` for less than 4, and `false` for more than 3. Setting this value will override defaults.
+Force large/small social buttons. Defaults to `true` when no `database` or `ad/ldap` connections enabled and `false` when at least one is configured. Although, setting this property will override previous defaults.
 
 ```js
-// Let Auth0Lock resolve the sizes
+// `false` when at least
+// 1 database connection
 lock.show();
 
-// force big buttons always
+// `true` when none
+lock.show({
+  connections: ['facebook', 'linkedin', 'amazon']
+});
+
+// force big buttons
 lock.show({
   socialBigButtons: true
 });
 
-// force small icons always
+// force small icons
 lock.show({
+  connections: ['facebook', 'linkedin', 'amazon'],
   socialBigButtons: false
 });
 ```
+
+![][socialbuttons-image]
 
 ### userPwdConnectionName {String}
 
@@ -292,4 +304,6 @@ Internally setted from `callback` parameter
 [dict-image]: https://cloudup.com/cfQWrtVACO3+
 [disablesignup-image]: https://cloudup.com/cdHWtzNrCAi+
 [disablereset-image]: https://cloudup.com/cnolm6HqGMq+
+[username-image]: https://cloudup.com/cYAiKnsV_EQ+
+[socialbuttons-image]: https://cloudup.com/cMsyrifz46s+
 [i18n-link]: https://github.com/auth0/lock/tree/master/i18n
