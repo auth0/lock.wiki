@@ -354,7 +354,7 @@ lock.show({
 
 ### sso {Boolean}
 
-Sets a cookie used for single sign on. This only applies to Database Connections when using `popup: true`. The cookie will bused later to show the "Last time you signed in with ..."
+Sets a cookie used for single sign on. This only applies to Database Connections when using `popup: true`. The cookie will bused later to allow `rememberLastLogin` display the **Last time you signed in with ...** message.
 
 ```js
 lock.show({
