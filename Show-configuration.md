@@ -150,7 +150,7 @@ Options for the `window.open` [position and size][windowopen-link] features.
 ```js
 lock.show({
   popup: true,
-  popupOptions: { width: 500, height: 600 }
+  popupOptions: { width: 300, heigth: 400, left: 200, top: 300 }
 });
 ```
 
