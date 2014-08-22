@@ -36,6 +36,9 @@ lock.showReset(options);
 - [userPwdConnectionName](#userpwdconnectionname-string)
 
 #### For authentication setup
+- [callbackURL](#callbackurl-string)
+- [callbackOnLocationHash](#callbackonlocationhash-boolean)
+- [forceJSONP](#forcejsonp-boolean)
 - [authParams](#authparams-object)
 - [sso](#sso-boolean)
 
@@ -301,6 +304,36 @@ lock.show({
 // force `test-database`
 lock.show({
   userPwdConnectionName: 'test-database'
+});
+```
+
+### callbackURL {String}
+
+The url auth0 will redirect back after authentication.
+
+```js
+lock.show({
+  callbackURL: 'http://mydomain.com/callback'
+});
+```
+
+### callbackOnLocationHash {Boolean}
+
+Should be set to `true` for Single Page Applications, otherwise `false`. Defaults to `false`.
+
+```js
+lock.show({
+  callbackOnLocationHash: true
+});
+```
+
+### forceJSONP {Boolean}
+
+Force JSONP requests for all `auth0-js` instance requests. This setup is useful when no CORS allowed. Defaults to `false`.
+
+```js
+lock.show({
+  forceJSONP: true
 });
 ```
 
