@@ -187,7 +187,7 @@ lock.show({
 
 ### closable {Boolean}
 
-Enable/disable closable feature when not embeded in DOM. Defaults to `true`.
+Enable/disable closable feature. Defaults to `true` for modal show and false for embedded.
 
 ```js
 // disable the X action on the widget when displayed as a modal.
@@ -195,6 +195,8 @@ lock.show({
   closable: false
 });
 ```
+
+![][closable-image]
 
 ### rememberLastLogin {Boolean}
 
@@ -315,6 +317,7 @@ Internally setted from `callback` parameter
 [disablesignup-image]: https://cloudup.com/cdHWtzNrCAi+
 [disablereset-image]: https://cloudup.com/cnolm6HqGMq+
 [username-image]: https://cloudup.com/cYAiKnsV_EQ+
+[closable-image]: https://cloudup.com/cySs9OP6yUc+
 [socialbuttons-image]: https://cloudup.com/cMsyrifz46s+
 [popup-image]: https://cloudup.com/cY08amfJ1yh+
 [windowopen-link]: https://developer.mozilla.org/en-US/docs/Web/API/Window.open#Position_and_size_features
