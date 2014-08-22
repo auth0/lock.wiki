@@ -218,6 +218,8 @@ lock.show({
 });
 ```
 
+![][remember-image]
+
 ### kerberosLogin {Boolean}
 
 Allows for Realm discovery by `AD`, `LDAP` connections. Defaults to `true`.
@@ -320,6 +322,7 @@ Internally setted from `callback` parameter
 [connections-image]: https://cloudup.com/c5lcry6Cj9C+
 [container-image]: https://cloudup.com/cs2FwrQg-Fh+
 [dict-image]: https://cloudup.com/cfQWrtVACO3+
+[remember-image]: https://cloudup.com/cUqUZgG_apa+
 [disablesignup-image]: https://cloudup.com/cdHWtzNrCAi+
 [disablereset-image]: https://cloudup.com/cnolm6HqGMq+
 [username-image]: https://cloudup.com/cYAiKnsV_EQ+
