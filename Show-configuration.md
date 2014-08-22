@@ -22,8 +22,8 @@ lock.showReset(options);
 - [dict](#dict-stringobject)
 - [container](#container-string)
 - [closable](#closable-boolean)
-- [focusInput](#focusinput-boolean)
 - [socialBigButtons](#socialbigbuttons-boolean)
+- [focusInput](#focusinput-boolean)
 - [usernameStyle](#usernamestyle-string)
 - [disableSignupAction](#disablesignupaction-boolean)
 - [signupLink](#signuplink-string)
@@ -62,27 +62,7 @@ lock.show({
 
 ![][connections-image]
 
-#### container {String}
-
-The `id` of the html element where the widget will be shown. This makes the widget be shown inline instead of in a popup.
-
-```html
-<div id="login"></div>
-
-<script>
-  // initialize
-  var lock = new Lock('xxxxxx', '<account>.auth0.com');
-
-  // render in `#hiw-login-container` element
-  lock.showLogin({
-    container: 'hiw-login-container'
-  });
-</script>
-```
-
-![][container-image]
-
-#### dict {String|Object}
+### dict {String|Object}
 
 `dict` can be a string matching the language (`'en'`, `'es'`, `'it'`, [etc.][i18n-link]) or an object containing your customized text labels. 
 
@@ -104,115 +84,27 @@ lock.show({
 ```
 ![][dict-image]
 
-#### disableSignupAction {Boolean}
+### container {String}
 
-Hides the Signup button. Defaults to `true` on `show*()` options and `false` on `.show`.
+The `id` of the html element where the widget will be shown. This makes the widget be shown inline instead of in a popup.
 
-```js
-// 
-lock.show({
-  disableSignupAction: true
-});
+```html
+<div id="login"></div>
+
+<script>
+  // initialize
+  var lock = new Lock('xxxxxx', '<account>.auth0.com');
+
+  // render in `#hiw-login-container` element
+  lock.showLogin({
+    container: 'hiw-login-container'
+  });
+</script>
 ```
 
-![][disablesignup-image]
+![][container-image]
 
-#### signupLink {String}
-
-Set the URL to be requested when clicking on the Signup button. When set, forces `disableSignupAction` to `false`.
-
-```js
-// 
-lock.show({
-  signupLink: 'https://yoursite.com/signup'
-});
-```
-
-#### disableResetAction {Boolean}
-
-Hides the reset password button. Defaults to `true` on `show*()` options and `false` on `.show`.
-
-```js
-// 
-lock.show({
-  disableResetAction: true
-});
-```
-
-![][disablereset-image]
-
-#### resetLink {String}
-
-Set the URL to be requested when clicking on the Reset password button. When set, forces `disableSignupAction` to `false`.
-
-```js
-// 
-lock.show({
-  resetLink: 'https://yoursite.com/reset-password'
-});
-```
-
-#### focusInput {Boolean}
-
-If true, the focus is set to the email field on the widget. Defaults to `false` when mobile or embedded mode, `true` in other cases.
-
-```js
-lock.show({
-  focusInput: false
-});
-```
-
-#### popup {Boolean}
-
-If set to true, shows a popup when trying to login with a Social or Enterprise IdP. Defaults to `false`. When a `callback`, `popup` is automatically set to `true`.
-
-```js
-lock.show({
-  popup: true
-});
-```
-
-![][popup-image]
-
-#### popupOptions {Object}
-
-Options for the `window.open` [position and size][windowopen-link] features. This only applies if `popup` is set to true.
-
-```js
-lock.show({
-  popup: true,
-  popupOptions: { width: 300, heigth: 400, left: 200, top: 300 }
-});
-```
-
-![][popupoptions-image]
-
-#### authParams {Object}
-
-You can send parameters when starting a login by adding them to the options object. The example below adds a `state` parameter with a value equal to `foo`.
-
-```js
-lock.show({
-  // ... other options ...
-  authParams: {
-    state: 'foo'
-  }
-});
-```
-
-> Note: For a full spec on every supported parameter check the wiki [article][authparams-link] on this topic.
-
-#### sso {Boolean}
-
-Sets a cookie used for single sign on. This only applies to Database Connections when using `popup: true`. The cookie will bused later to show the "Last time you signed in with ..."
-
-```js
-lock.show({
-  sso: true
-});
-```
-
-#### closable {Boolean}
+### closable {Boolean}
 
 Enable/disable closable feature. Defaults to `true` for modal show and false for embedded.
 
@@ -228,7 +120,134 @@ lock.show({
 
 ![][closable-image]
 
-#### rememberLastLogin {Boolean}
+### socialBigButtons {Boolean}
+
+Force large/small social buttons. Defaults to `true` when no `database` or `ad/ldap` connections enabled and `false` when at least one is configured. Although, setting this property will override previous defaults.
+
+```js
+// `false` when at least
+// 1 database connection
+lock.show();
+
+// `true` when none
+lock.show({
+  connections: ['facebook', 'linkedin', 'amazon']
+});
+
+// force big buttons
+lock.show({
+  socialBigButtons: true
+});
+
+// force small icons
+lock.show({
+  connections: ['facebook', 'linkedin', 'amazon'],
+  socialBigButtons: false
+});
+```
+
+![][socialbuttons-image]
+
+### focusInput {Boolean}
+
+If true, the focus is set to the email field on the widget. Defaults to `false` when mobile or embedded mode, `true` in other cases.
+
+```js
+lock.show({
+  focusInput: false
+});
+```
+
+### usernameStyle {String}
+
+Set `username` input `type` to either `username` or `email`. Defaults to `email`.
+
+```js
+// email as default username style
+lock.show();
+
+// force `username` input style
+lock.show({
+  usernameStyle: 'username'
+});
+```
+
+![][username-image]
+
+### disableSignupAction {Boolean}
+
+Hides the Signup button. Defaults to `true` on `show*()` options and `false` on `.show`.
+
+```js
+// 
+lock.show({
+  disableSignupAction: true
+});
+```
+
+![][disablesignup-image]
+
+### signupLink {String}
+
+Set the URL to be requested when clicking on the Signup button. When set, forces `disableSignupAction` to `false`.
+
+```js
+// 
+lock.show({
+  signupLink: 'https://yoursite.com/signup'
+});
+```
+
+### disableResetAction {Boolean}
+
+Hides the reset password button. Defaults to `true` on `show*()` options and `false` on `.show`.
+
+```js
+// 
+lock.show({
+  disableResetAction: true
+});
+```
+
+![][disablereset-image]
+
+### resetLink {String}
+
+Set the URL to be requested when clicking on the Reset password button. When set, forces `disableSignupAction` to `false`.
+
+```js
+// 
+lock.show({
+  resetLink: 'https://yoursite.com/reset-password'
+});
+```
+
+### popup {Boolean}
+
+If set to true, shows a popup when trying to login with a Social or Enterprise IdP. Defaults to `false`. When a `callback`, `popup` is automatically set to `true`.
+
+```js
+lock.show({
+  popup: true
+});
+```
+
+![][popup-image]
+
+### popupOptions {Object}
+
+Options for the `window.open` [position and size][windowopen-link] features. This only applies if `popup` is set to true.
+
+```js
+lock.show({
+  popup: true,
+  popupOptions: { width: 300, heigth: 400, left: 200, top: 300 }
+});
+```
+
+![][popupoptions-image]
+
+### rememberLastLogin {Boolean}
 
 Request for SSO data and enable **Last time you signed in with[...]** message. Defaults to `true`.
 
@@ -260,50 +279,6 @@ lock.show({
 });
 ```
 
-#### usernameStyle {String}
-
-Set `username` input `type` to either `username` or `email`. Defaults to `email`.
-
-```js
-// email as default username style
-lock.show();
-
-// force `username` input style
-lock.show({
-  usernameStyle: 'username'
-});
-```
-
-![][username-image]
-
-### socialBigButtons {Boolean}
-
-Force large/small social buttons. Defaults to `true` when no `database` or `ad/ldap` connections enabled and `false` when at least one is configured. Although, setting this property will override previous defaults.
-
-```js
-// `false` when at least
-// 1 database connection
-lock.show();
-
-// `true` when none
-lock.show({
-  connections: ['facebook', 'linkedin', 'amazon']
-});
-
-// force big buttons
-lock.show({
-  socialBigButtons: true
-});
-
-// force small icons
-lock.show({
-  connections: ['facebook', 'linkedin', 'amazon'],
-  socialBigButtons: false
-});
-```
-
-![][socialbuttons-image]
-
 ### userPwdConnectionName {String}
 
 When multiple Database/AD-LDAP connections, specify which one should be used with the Email/Password fields. Defaults to the first Database connection found (if exists) or the first AD-LDAP connection found.
@@ -326,6 +301,31 @@ lock.show({
 // force `test-database`
 lock.show({
   userPwdConnectionName: 'test-database'
+});
+```
+
+### authParams {Object}
+
+You can send parameters when starting a login by adding them to the options object. The example below adds a `state` parameter with a value equal to `foo`.
+
+```js
+lock.show({
+  // ... other options ...
+  authParams: {
+    state: 'foo'
+  }
+});
+```
+
+> Note: For a full spec on every supported parameter check the wiki [article][authparams-link] on this topic.
+
+### sso {Boolean}
+
+Sets a cookie used for single sign on. This only applies to Database Connections when using `popup: true`. The cookie will bused later to show the "Last time you signed in with ..."
+
+```js
+lock.show({
+  sso: true
 });
 ```
 
