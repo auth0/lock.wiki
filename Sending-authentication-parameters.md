@@ -1,5 +1,3 @@
-## authParams {Object}
-
 You can send parameters when starting a login by adding them to the options object. The example below adds a `state` parameter with a value equal to `foo`.
 
 ```js
