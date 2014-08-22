@@ -178,7 +178,9 @@ lock.show({
 });
 ```
 
-The following parameters are supported: `access_token`, `scope`, `protocol`, `device`, `request_id`, `connection_scopes`, `nonce`, `offline_mode` and `state`. For a full spec on each parameter check the wiki [article][authparams-link] on this topic.
+The following parameters are supported: `access_token`, `scope`, `protocol`, `device`, `request_id`, `connection_scopes`, `nonce`, `offline_mode` and `state`.
+
+> Note: For a full spec on each parameter check the wiki [article][authparams-link] on this topic.
 
 ### extraParams {Object}
 
