@@ -311,5 +311,5 @@ Internally setted from `callback` parameter
 [socialbuttons-image]: https://cloudup.com/cMsyrifz46s+
 [popup-image]: https://cloudup.com/cY08amfJ1yh+
 [windowopen-link]: https://developer.mozilla.org/en-US/docs/Web/API/Window.open#Position_and_size_features
-[popupoptions-image]:https://cloudup.com/cBmlVbIjYyx+
+[popupoptions-image]: https://cloudup.com/cqvq_Gz5VUZ+
 [i18n-link]: https://github.com/auth0/lock/tree/master/i18n
