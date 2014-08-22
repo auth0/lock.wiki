@@ -17,9 +17,7 @@ lock.showSignup(options);
 lock.showReset(options);
 ```
 
-### List of allowed options
-
-#### display
+#### For display customization
 - [connections](#connections-array)
 - [dict](#dict-stringobject)
 - [container](#container-string)
@@ -37,11 +35,11 @@ lock.showReset(options);
 - [kerberosLogin](#kerberoslogin-boolean)
 - [userPwdConnectionName](#userpwdconnectionname-string)
 
-#### advanced
+#### For authentication setup
 - [authParams](#authparams-object)
 - [sso](#sso-boolean)
 
-#### connections {Array}
+### connections {Array}
 Array of connections that will be used for the `signin|signup|reset` actions. Defaults to all enabled connections.
 
 ```js
