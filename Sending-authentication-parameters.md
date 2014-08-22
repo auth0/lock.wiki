@@ -1,4 +1,6 @@
-You can send extra parameters when starting a login by adding them to the options object. The example below adds a `state` parameter with a value equal to `foo`.
+## authParams {Object}
+
+You can send parameters when starting a login by adding them to the options object. The example below adds a `state` parameter with a value equal to `foo`.
 
 ```js
 lock.show({
@@ -10,19 +12,6 @@ lock.show({
 ```
 
 The following parameters are supported: `access_token`, `scope`, `protocol`, `device`, `request_id`, `connection_scopes`, `nonce`, `offline_mode` and `state`.
-
-There are other extra parameters that will depend on the provider. For example, Google allows you to get back a `refresh_token` only if you explicitly ask for `access_type=offline`. We support sending arbitrary parameters like this:
-
-```js
-lock.show({
-  // ... other options ...
-  extraParams: {
-    access_type: 'offline'
-  }
-});
-```
-
-> Note: this would be analogous to trigger the login with `https://@@account.namespace@@/authorize?state=foo&access_type=offline&...`.
 
 ### Scope
 
