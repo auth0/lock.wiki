@@ -17,7 +17,29 @@ lock.showSignup(options);
 lock.showReset(options);
 ```
 
-### connections {Array}
+### List of allowed options
+
+- [connections](#connections-array)
+- [container](#container-string)
+- [dict](#dict-stringobject)
+- [disableSignupAction](#disablesignupaction-boolean)
+- [signupLink](#signuplink-string)
+- [disableResetAction](#disableresetaction-boolean)
+- [resetLink](#resetlink-string)
+- [focusInput](#focusinput-boolean)
+- [popup](#popup-boolean)
+- [popupoptions](#popupoptions-object)
+- [authParams](#authparams-object)
+- [ss0](#sso-boolean)
+- [closable](#closable-boolean)
+- [rememberLastLogin](#rememberlastlogin-boolean)
+- [kerberosLogin](#kerberoslogin-boolean)
+- [usernameStyle](#usernamestyle-string)
+- [usernameStyle](#usernamestyle-string)
+- [socialBigButtons](#socialbigbuttons-boolean)
+- [userPwdConnectionName](#userpwdconnectionname-string)
+
+#### connections {Array}
 Array of enabled connections that will be used for the `signin|signup|reset` actions. Defaults to all enabled connections.
 
 ```js
@@ -40,7 +62,7 @@ lock.show({
 
 ![][connections-image]
 
-### container {String}
+#### container {String}
 
 The `id` of the html element where the widget will be contained in `DOM`.
 
@@ -60,7 +82,7 @@ The `id` of the html element where the widget will be contained in `DOM`.
 
 ![][container-image]
 
-### dict {String|Object}
+#### dict {String|Object}
 
 `dict` is a string matching the language (`'en'`, `'es'`, `'it'`, [etc.][i18n-link]) or object containing all your customized text labels.
 
@@ -82,7 +104,7 @@ lock.show({
 ```
 ![][dict-image]
 
-### disableSignupAction {Boolean}
+#### disableSignupAction {Boolean}
 
 Force hide signup button action. Defaults to `false` on `.show`, and `true` on every other `.show*()` action.
 
