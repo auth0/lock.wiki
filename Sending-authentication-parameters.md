@@ -11,7 +11,8 @@ lock.show({
 
 The following parameters are supported: `access_token`, `scope`, `protocol`, `device`, `request_id`, `connection_scopes`, `nonce`, `offline_mode` and `state`.
 
-### Scope
+## Supported parameters
+### scope {string}
 
 There are different values supported for scope:
 
@@ -19,7 +20,7 @@ There are different values supported for scope:
 * `scope: 'openid profile'`: If you want the entire user profile to be part of the `id_token`.
 * `scope: 'openid {attr1} {attr2} {attrN}'`: If you want only specific user's attributes to be part of the `id_token` (For example: `scope: 'openid name email picture'`).
 
-### Connection Scopes
+### connection_scopes {Object}
 
 The `connection_scopes` parameter allows for dynamically specifying scopes on any connection. This is useful if you want to initially start with a set of scopes (defined on the dashboard), but later on request the user for extra permissions or attributes.
 
