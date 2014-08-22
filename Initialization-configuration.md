@@ -20,10 +20,5 @@ var lock = new Auth0Lock(clientID, domain, options);
 
 | Name                    | Type            | Description
 |:----------------------- |:---------------:|:------------
-| callbackURL             | [Boolean]       | The url auth0 will redirect back after authentication.
-| callbackOnLocationHash  | [Boolean]       | Should be set to `true` for Single Page Applications, otherwise `false`. Default is `false`.
-| forceJSONP              | [Boolean]       | Force JSONP requests for all `auth0-js` instance requests. Default is `false`
 | cdn                     | [String]        | Use as CDN base url. Defaults to `domain` if it doesn't equal `*.auth0.com`
 | assetsUrl               | [String]        | Use as assets base url. Defaults to `domain` if it doesn't equal `*.auth0.com`
-
-### Use cases
