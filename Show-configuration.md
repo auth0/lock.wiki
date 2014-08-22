@@ -165,17 +165,35 @@ lock.show({
 
 ![][popupoptions-image]
 
-### extraParameters {Object}
+### authParams {Object}
 
-List of parameters for `auth0.js` API call request.
+You can send parameters when starting a login by adding them to the options object. The example below adds a `state` parameter with a value equal to `foo`.
 
 ```js
 lock.show({
-  extraParameters: {
-    offline_mode: true
+  // ... other options ...
+  authParams: {
+    state: 'foo'
   }
-})
+});
 ```
+
+The following parameters are supported: `access_token`, `scope`, `protocol`, `device`, `request_id`, `connection_scopes`, `nonce`, `offline_mode` and `state`. For a full spec on each parameter check the wiki [article][authparams-link] on this topic.
+
+### extraParams {Object}
+
+There are other extra parameters that will depend on the provider. For example, Google allows you to get back a `refresh_token` only if you explicitly ask for `access_type=offline`. We support sending arbitrary parameters like this:
+
+```js
+lock.show({
+  // ... other options ...
+  extraParams: {
+    access_type: 'offline'
+  }
+});
+```
+
+> Note: this would be analogous to trigger the login with `https://@@account.namespace@@/authorize?access_type=offline&...`.
 
 ### sso {Boolean}
 
@@ -326,6 +344,7 @@ Internally setted from `callback` parameter
 [disablesignup-image]: https://cloudup.com/cdHWtzNrCAi+
 [disablereset-image]: https://cloudup.com/cnolm6HqGMq+
 [username-image]: https://cloudup.com/cYAiKnsV_EQ+
+[authparams-link]: https://github.com/auth0/lock/wiki/Sending-authentication-parameters
 [closable-image]: https://cloudup.com/cySs9OP6yUc+
 [socialbuttons-image]: https://cloudup.com/cMsyrifz46s+
 [popup-image]: https://cloudup.com/cY08amfJ1yh+
