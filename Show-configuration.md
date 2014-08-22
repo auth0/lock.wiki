@@ -145,7 +145,7 @@ lock.show({
 
 ### popupOptions {Object}
 
-Options for the `window.open` parameters.
+Options for the `window.open` [position and size][windowopen-link] features.
 
 ```js
 lock.show({
@@ -153,6 +153,8 @@ lock.show({
   popupOptions: { width: 500, height: 600 }
 });
 ```
+
+![][popupoptions-image]
 
 ### extraParameters {Object}
 
@@ -308,4 +310,6 @@ Internally setted from `callback` parameter
 [username-image]: https://cloudup.com/cYAiKnsV_EQ+
 [socialbuttons-image]: https://cloudup.com/cMsyrifz46s+
 [popup-image]: https://cloudup.com/cY08amfJ1yh+
+[windowopen-link]: https://developer.mozilla.org/en-US/docs/Web/API/Window.open#Position_and_size_features
+[popupoptions-image]:https://cloudup.com/cBmlVbIjYyx+
 [i18n-link]: https://github.com/auth0/lock/tree/master/i18n
