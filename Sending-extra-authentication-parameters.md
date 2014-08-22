@@ -16,7 +16,7 @@ There are other extra parameters that will depend on the provider. For example, 
 ```js
 lock.show({
   // ... other options ...
-  extraParameters: {
+  extraParams: {
     access_type: 'offline'
   }
 });
