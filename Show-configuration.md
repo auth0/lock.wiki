@@ -178,24 +178,7 @@ lock.show({
 });
 ```
 
-The following parameters are supported: `access_token`, `scope`, `protocol`, `device`, `request_id`, `connection_scopes`, `nonce`, `offline_mode` and `state`.
-
-> Note: For a full spec on each parameter check the wiki [article][authparams-link] on this topic.
-
-### extraParams {Object}
-
-There are other extra parameters that will depend on the provider. For example, Google allows you to get back a `refresh_token` only if you explicitly ask for `access_type=offline`. We support sending arbitrary parameters like this:
-
-```js
-lock.show({
-  // ... other options ...
-  extraParams: {
-    access_type: 'offline'
-  }
-});
-```
-
-> Note: this would be analogous to trigger the login with `https://@@account.namespace@@/authorize?access_type=offline&...`.
+> Note: For a full spec on every supported parameter check the wiki [article][authparams-link] on this topic.
 
 ### sso {Boolean}
 
