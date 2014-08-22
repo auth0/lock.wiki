@@ -4,9 +4,16 @@ The **Auth0Lock** can be customized through the `options` parameter sent to the 
 ```js
 var lock = new Auth0Lock('clientID', 'account.auth0.com');
 
+// default signin with signup and reset actions
 lock.show(options);
+
+// only signin
 lock.showSignin(options);
+
+// only signup
 lock.showSignup(options);
+
+// only reset
 lock.showReset(options);
 ```
 
