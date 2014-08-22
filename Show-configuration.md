@@ -42,7 +42,7 @@ lock.show({
 
 ### container {String}
 
-The `id` of the `NodeElement` where the widget will be contained in `DOM`.
+The `id` of the html element where the widget will be contained in `DOM`.
 
 ```html
 <div id="login"></div>
@@ -51,12 +51,14 @@ The `id` of the `NodeElement` where the widget will be contained in `DOM`.
   // initialize
   var lock = new Lock('xxxxxx', '<account>.auth0.com');
 
-  // render in `login` container
+  // render in `#hiw-login-container` element
   lock.show({
-    container: 'login'
+    container: 'hiw-login-container'
   });
 </script>
 ```
+
+![][container-image]
 
 ### dict {String|Object}
 
@@ -316,6 +318,7 @@ Internally setted from `callback` parameter
 
 
 [connections-image]: https://cloudup.com/c5lcry6Cj9C+
+[container-image]: https://cloudup.com/cs2FwrQg-Fh+
 [dict-image]: https://cloudup.com/cfQWrtVACO3+
 [disablesignup-image]: https://cloudup.com/cdHWtzNrCAi+
 [disablereset-image]: https://cloudup.com/cnolm6HqGMq+
