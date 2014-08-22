@@ -190,7 +190,10 @@ lock.show({
 Enable/disable closable feature. Defaults to `true` for modal show and false for embedded.
 
 ```js
-// disable the X action on the widget when displayed as a modal.
+// closable action enabled by default
+lock.show();
+
+// disable the closable action
 lock.show({
   closable: false
 });
