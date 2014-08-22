@@ -30,17 +30,16 @@ lock.showReset(options);
 - [popup](#popup-boolean)
 - [popupoptions](#popupoptions-object)
 - [authParams](#authparams-object)
-- [ss0](#sso-boolean)
+- [sso](#sso-boolean)
 - [closable](#closable-boolean)
 - [rememberLastLogin](#rememberlastlogin-boolean)
 - [kerberosLogin](#kerberoslogin-boolean)
-- [usernameStyle](#usernamestyle-string)
 - [usernameStyle](#usernamestyle-string)
 - [socialBigButtons](#socialbigbuttons-boolean)
 - [userPwdConnectionName](#userpwdconnectionname-string)
 
 #### connections {Array}
-Array of enabled connections that will be used for the `signin|signup|reset` actions. Defaults to all enabled connections.
+Array of connections that will be used for the `signin|signup|reset` actions. Defaults to all enabled connections.
 
 ```js
 // The following will only display
@@ -64,7 +63,7 @@ lock.show({
 
 #### container {String}
 
-The `id` of the html element where the widget will be contained in `DOM`.
+The `id` of the html element where the widget will be shown. This makes the widget be shown inline instead of in a popup.
 
 ```html
 <div id="login"></div>
@@ -74,7 +73,7 @@ The `id` of the html element where the widget will be contained in `DOM`.
   var lock = new Lock('xxxxxx', '<account>.auth0.com');
 
   // render in `#hiw-login-container` element
-  lock.show({
+  lock.showLogin({
     container: 'hiw-login-container'
   });
 </script>
@@ -84,7 +83,7 @@ The `id` of the html element where the widget will be contained in `DOM`.
 
 #### dict {String|Object}
 
-`dict` is a string matching the language (`'en'`, `'es'`, `'it'`, [etc.][i18n-link]) or object containing all your customized text labels.
+`dict` can be a string matching the language (`'en'`, `'es'`, `'it'`, [etc.][i18n-link]) or an object containing your customized text labels. 
 
 ```js
 // select a supported language
@@ -106,7 +105,7 @@ lock.show({
 
 #### disableSignupAction {Boolean}
 
-Force hide signup button action. Defaults to `false` on `.show`, and `true` on every other `.show*()` action.
+Hides the Signup button. Defaults to `true` on `show*()` options and `false` on `.show`.
 
 ```js
 // 
@@ -117,9 +116,9 @@ lock.show({
 
 ![][disablesignup-image]
 
-### signupLink {String}
+#### signupLink {String}
 
-Set `signup` button action link to `signupLink`. When set, forces `disableSignupAction` to `false`.
+Set the URL to be requested when clicking on the Signup button. When set, forces `disableSignupAction` to `false`.
 
 ```js
 // 
@@ -128,9 +127,9 @@ lock.show({
 });
 ```
 
-### disableResetAction {Boolean}
+#### disableResetAction {Boolean}
 
-Force hide reset button action. Defaults to `false` on `.show`, and `true` on every other `.show*()` action.
+Hides the reset password button. Defaults to `true` on `show*()` options and `false` on `.show`.
 
 ```js
 // 
@@ -141,9 +140,9 @@ lock.show({
 
 ![][disablereset-image]
 
-### resetLink {String}
+#### resetLink {String}
 
-Set `reset` button action link to `forgotLink`. When set, forces `disableResetAction` to `false`.
+Set the URL to be requested when clicking on the Reset password button. When set, forces `disableSignupAction` to `false`.
 
 ```js
 // 
@@ -152,9 +151,9 @@ lock.show({
 });
 ```
 
-### focusInput {Boolean}
+#### focusInput {Boolean}
 
-Resolves whether focus or not the *email|username* input when shown. Defaults to `false` when mobile or embedded mode, `true` in other cases.
+If true, the focus is set to the email field on the widget. Defaults to `false` when mobile or embedded mode, `true` in other cases.
 
 ```js
 lock.show({
@@ -162,9 +161,9 @@ lock.show({
 });
 ```
 
-### popup {Boolean}
+#### popup {Boolean}
 
-Enable popup mode. Defaults to `false`. When a `callback` is provided it's set to `true` and enables `no-redirect` mode fosigning in.
+If set to true, shows a popup when trying to login with a Social or Enterprise IdP. Defaults to `false`. When a `callback`, `popup` is automatically set to `true`.
 
 ```js
 lock.show({
@@ -174,9 +173,9 @@ lock.show({
 
 ![][popup-image]
 
-### popupOptions {Object}
+#### popupOptions {Object}
 
-Options for the `window.open` [position and size][windowopen-link] features.
+Options for the `window.open` [position and size][windowopen-link] features. This only applies if `popup` is set to true.
 
 ```js
 lock.show({
@@ -187,7 +186,7 @@ lock.show({
 
 ![][popupoptions-image]
 
-### authParams {Object}
+#### authParams {Object}
 
 You can send parameters when starting a login by adding them to the options object. The example below adds a `state` parameter with a value equal to `foo`.
 
@@ -202,7 +201,7 @@ lock.show({
 
 > Note: For a full spec on every supported parameter check the wiki [article][authparams-link] on this topic.
 
-### sso {Boolean}
+#### sso {Boolean}
 
 Sets a cookie used for single sign on. This only applies to Database Connections when using `popup: true`. The cookie will bused later to show the "Last time you signed in with ..."
 
@@ -212,7 +211,7 @@ lock.show({
 });
 ```
 
-### closable {Boolean}
+#### closable {Boolean}
 
 Enable/disable closable feature. Defaults to `true` for modal show and false for embedded.
 
@@ -228,7 +227,7 @@ lock.show({
 
 ![][closable-image]
 
-### rememberLastLogin {Boolean}
+#### rememberLastLogin {Boolean}
 
 Request for SSO data and enable **Last time you signed in with[...]** message. Defaults to `true`.
 
@@ -260,7 +259,7 @@ lock.show({
 });
 ```
 
-### usernameStyle {String}
+#### usernameStyle {String}
 
 Set `username` input `type` to either `username` or `email`. Defaults to `email`.
 
