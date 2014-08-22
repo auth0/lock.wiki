@@ -30,7 +30,7 @@ lock.showReset(options);
 - [disableResetAction](#disableresetaction-boolean)
 - [resetLink](#resetlink-string)
 - [popup](#popup-boolean)
-- [popupoptions](#popupoptions-object)
+- [popupOptions](#popupoptions-object)
 - [rememberLastLogin](#rememberlastlogin-boolean)
 - [kerberosLogin](#kerberoslogin-boolean)
 - [userPwdConnectionName](#userpwdconnectionname-string)
