@@ -19,24 +19,27 @@ lock.showReset(options);
 
 ### List of allowed options
 
+#### display
 - [connections](#connections-array)
-- [container](#container-string)
 - [dict](#dict-stringobject)
+- [container](#container-string)
+- [closable](#closable-boolean)
+- [focusInput](#focusinput-boolean)
+- [socialBigButtons](#socialbigbuttons-boolean)
+- [usernameStyle](#usernamestyle-string)
 - [disableSignupAction](#disablesignupaction-boolean)
 - [signupLink](#signuplink-string)
 - [disableResetAction](#disableresetaction-boolean)
 - [resetLink](#resetlink-string)
-- [focusInput](#focusinput-boolean)
 - [popup](#popup-boolean)
 - [popupoptions](#popupoptions-object)
-- [authParams](#authparams-object)
-- [sso](#sso-boolean)
-- [closable](#closable-boolean)
 - [rememberLastLogin](#rememberlastlogin-boolean)
 - [kerberosLogin](#kerberoslogin-boolean)
-- [usernameStyle](#usernamestyle-string)
-- [socialBigButtons](#socialbigbuttons-boolean)
 - [userPwdConnectionName](#userpwdconnectionname-string)
+
+#### advanced
+- [authParams](#authparams-object)
+- [sso](#sso-boolean)
 
 #### connections {Array}
 Array of connections that will be used for the `signin|signup|reset` actions. Defaults to all enabled connections.
