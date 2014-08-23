@@ -17,9 +17,9 @@ lock.showSignup(options);
 lock.showReset(options);
 ```
 
-### Table of Contents
+#### Table of Contents
 
-**For display customization**
+**For display customization**:
 - [connections](#connections-array)
 - [dict](#dict-stringobject)
 - [container](#container-string)
@@ -37,7 +37,7 @@ lock.showReset(options);
 - [integratedWindowsLogin](#integratedwindowslogin-boolean)
 - [defaultUserPasswordConnection](#defaultuserpasswordconnection-string)
 
-**For authentication setup**
+**For authentication setup**:
 - [callbackURL](#callbackurl-string)
 - [responseType](#responsetype-boolean)
 - [forceJSONP](#forcejsonp-boolean)
@@ -108,6 +108,24 @@ The `id` of the html element where the widget will be shown. This makes the widg
 ```
 
 ![][container-image]
+
+### icon {String}
+
+`Url` for an image to load in place of the *Auth0Lock* header badge. Recommended max height of `58px` for a better user experience. Defaults to placeholder image.
+
+```js
+// Show default placeholder
+lock.show();
+
+// customize with own logo/badge
+lock.show({
+  icon: 'https://auth0.com/boot/badge.png'
+});
+```
+
+![][icon-image]
+
+> Note: To disable the header badge at all UI customizations are required. Read the wiki [[article|ui-customization]] on this topic.
 
 ### closable {Boolean}
 
@@ -381,6 +399,7 @@ Internally setted from `callback` parameter
 
 [connections-image]: https://cloudup.com/c5lcry6Cj9C+
 [container-image]: https://cloudup.com/cs2FwrQg-Fh+
+[icon-image]: https://cloudup.com/ca-expy_GvW+
 [dict-image]: https://cloudup.com/cfQWrtVACO3+
 [remember-image]: https://cloudup.com/cUqUZgG_apa+
 [disablesignup-image]: https://cloudup.com/cdHWtzNrCAi+
