@@ -37,7 +37,7 @@ lock.showReset(options);
 
 #### For authentication setup
 - [callbackURL](#callbackurl-string)
-- [callbackOnLocationHash](#callbackonlocationhash-boolean)
+- [responseType](#responsetype-boolean)
 - [forceJSONP](#forcejsonp-boolean)
 - [authParams](#authparams-object)
 - [sso](#sso-boolean)
@@ -317,13 +317,13 @@ lock.show({
 });
 ```
 
-### callbackOnLocationHash {Boolean}
+### responseType {Boolean}
 
-Should be set to `true` for Single Page Applications, otherwise `false`. Defaults to `false`.
+Should be set to `token` for *Single Page Applications*, otherwise `code`. Defaults to `code`.
 
 ```js
 lock.show({
-  callbackOnLocationHash: true
+  responseType: 'token'
 });
 ```
 
