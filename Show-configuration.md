@@ -33,7 +33,7 @@ lock.showReset(options);
 - [popupOptions](#popupoptions-object)
 - [rememberLastLogin](#rememberlastlogin-boolean)
 - [integratedWindowsLogin](#integratedwindowslogin-boolean)
-- [userPwdConnectionName](#userpwdconnectionname-string)
+- [defaultUserPasswordConnection](#defaultuserpasswordconnection-string)
 
 #### For authentication setup
 - [callbackURL](#callbackurl-string)
@@ -282,7 +282,7 @@ lock.show({
 });
 ```
 
-### userPwdConnectionName {String}
+### defaultUserPasswordConnection {String}
 
 When multiple Database/AD-LDAP connections, specify which one should be used with the Email/Password fields. Defaults to the first Database connection found (if exists) or the first AD-LDAP connection found.
 > Shall be renamed to just `forceDatabase`.
@@ -303,7 +303,7 @@ lock.show({
 
 // force `test-database`
 lock.show({
-  userPwdConnectionName: 'test-database'
+  defaultUserPasswordConnection: 'test-database'
 });
 ```
 
