@@ -23,6 +23,7 @@ lock.showReset(options);
 - [connections](#connections-array)
 - [dict](#dict-stringobject)
 - [container](#container-string)
+- [icon](#icon-string)
 - [closable](#closable-boolean)
 - [socialBigButtons](#socialbigbuttons-boolean)
 - [focusInput](#focusinput-boolean)
