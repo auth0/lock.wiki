@@ -1,3 +1,5 @@
+# DEPRECATED
+
 ## Testing
 
 To run the tests you need to `npm install -g testem grunt` and then run `grunt test` at the root of this project.
