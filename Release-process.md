@@ -1,3 +1,5 @@
+# DEPRECATED
+
 To release a new version of the `Auth0Lock`, the following steps need to be executed in order:
 
 ```bash
