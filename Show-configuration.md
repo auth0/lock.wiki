@@ -32,7 +32,7 @@ lock.showReset(options);
 - [popup](#popup-boolean)
 - [popupOptions](#popupoptions-object)
 - [rememberLastLogin](#rememberlastlogin-boolean)
-- [kerberosLogin](#kerberoslogin-boolean)
+- [integratedWindowsLogin](#integratedwindowslogin-boolean)
 - [userPwdConnectionName](#userpwdconnectionname-string)
 
 #### For authentication setup
@@ -267,7 +267,7 @@ lock.show({
 
 ![][remember-image]
 
-### kerberosLogin {Boolean}
+### integratedWindowsLogin {Boolean}
 
 Allows for Realm discovery by `AD`, `LDAP` connections. Defaults to `true`.
 
@@ -278,7 +278,7 @@ lock.show();
 // disable Realm discovery to force
 // input of credentials
 lock.show({
-  kerberosLogin: false
+  integratedWindowsLogin: false
 });
 ```
 
