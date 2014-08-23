@@ -17,7 +17,9 @@ lock.showSignup(options);
 lock.showReset(options);
 ```
 
-#### For display customization
+### Table of Contents
+
+**For display customization**
 - [connections](#connections-array)
 - [dict](#dict-stringobject)
 - [container](#container-string)
@@ -35,7 +37,7 @@ lock.showReset(options);
 - [integratedWindowsLogin](#integratedwindowslogin-boolean)
 - [defaultUserPasswordConnection](#defaultuserpasswordconnection-string)
 
-#### For authentication setup
+**For authentication setup**
 - [callbackURL](#callbackurl-string)
 - [responseType](#responsetype-boolean)
 - [forceJSONP](#forcejsonp-boolean)
