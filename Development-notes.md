@@ -4,4 +4,6 @@ Run `grunt dev` and point your browser to `http://localhost:9999/test_harness.ht
 
 Run `grunt phantom` if you have PhantomJS installed.
 
-Run `grunt integration` (or `npm test`) if you have SauceLabs account. You will need a `SAUCE_ACCESS_KEY` and `SAUCE_USERNAME` env variables.
+Run `grunt integration` (or `npm test`) if you have [SauceLabs][sauce-url] account. You will need a `SAUCE_ACCESS_KEY` and `SAUCE_USERNAME` env variables.
+
+[sauce-url]: http://saucelabs.com
