@@ -22,11 +22,11 @@ lock.removeListener('signin ready', signinHandlerFn);
 
 ## Index of events
 
-`show`: Triggers when the Lock early opens.
-`ready`: Triggers when the Lock is ready for user interaction.
-`signin ready`: Triggers when signin mode view is displayed.
-`signup ready`: Triggers when signup mode is displayed.
-`reset ready`: Triggers when reset mode is displayed.
-`loggedin ready`: Triggers when loggedin mode is displayed.
-`kerberos ready`: Triggers when integrated windows authentication mode is displayed.
-`client initialized`: (**internal only**)Triggers when `clientID`'s config data is fetched and loaded.
+- `show`: Triggers when the Lock early opens.
+- `ready`: Triggers when the Lock is ready for user interaction.
+- `signin ready`: Triggers when signin mode view is displayed.
+- `signup ready`: Triggers when signup mode is displayed.
+- `reset ready`: Triggers when reset mode is displayed.
+- `loggedin ready`: Triggers when loggedin mode is displayed.
+- `kerberos ready`: Triggers when integrated windows authentication mode is displayed.
+- `client initialized`: (**internal only**)Triggers when `clientID`'s config data is fetched and loaded.
