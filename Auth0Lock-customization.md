@@ -383,6 +383,8 @@ lock.show({
 });
 ```
 
+***
+
 ## Internally resolved
 
 The following are all internal options. The only reason to be listed here is to have a full documentation for the options object.
