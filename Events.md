@@ -29,4 +29,5 @@ lock.removeListener('signin ready', signinHandlerFn);
 - `reset ready`: Triggers when reset mode is displayed.
 - `loggedin ready`: Triggers when loggedin mode is displayed.
 - `kerberos ready`: Triggers when integrated windows authentication mode is displayed.
+- `loading ready`: Triggers when loading mode is displayed.
 - `client initialized`: (**internal only**)Triggers when `clientID`'s config data is fetched and loaded.
