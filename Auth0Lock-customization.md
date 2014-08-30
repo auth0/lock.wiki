@@ -102,7 +102,7 @@ The `id` of the html element where the widget will be shown. This makes the widg
   var lock = new Lock('xxxxxx', '<account>.auth0.com');
 
   // render in `#hiw-login-container` element
-  lock.showLogin({
+  lock.show({
     container: 'hiw-login-container'
   });
 </script>
