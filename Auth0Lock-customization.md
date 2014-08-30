@@ -95,7 +95,7 @@ lock.show({
 The `id` of the html element where the widget will be shown. This makes the widget be shown inline instead of in a popup.
 
 ```html
-<div id="login"></div>
+<div id="hiw-login-container"></div>
 
 <script>
   // initialize
