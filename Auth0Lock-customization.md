@@ -70,7 +70,7 @@ lock.show({
 
 ### dict {String|Object}
 
-`dict` can be a string matching the language (`'en'`, `'es'`, `'it'`, [etc.][i18n-link]) or an object containing your customized text labels. 
+`dict` can be a string matching the language (`'en'`, `'es'`, `'it'`, [etc.][i18n-link]) or an object containing your customized text labels. To learn how to customize error messages, you can [read more here](/Customizing-error-messages)
 
 ```js
 // select a supported language
@@ -94,7 +94,7 @@ lock.show({
 
 The `id` of the html element where the widget will be shown. This makes the widget be shown inline instead of in a popup.
 
-```html
+````html
 <div id="hiw-login-container"></div>
 
 <script>
@@ -106,9 +106,9 @@ The `id` of the html element where the widget will be shown. This makes the widg
     container: 'hiw-login-container'
   });
 </script>
-```
+````
 
-![][container-image]
+![container][container-image]
 
 ### icon {String}
 
@@ -184,7 +184,7 @@ lock.show({
 
 ### usernameStyle {String}
 
-Set `username` input `type` to either `username` or `email`. Defaults to `email`.
+If you don't want to validate that the user enters an email, just set this to `username`. Defaults to `email`
 
 ```js
 // email as default username style
@@ -248,11 +248,15 @@ lock.show({
 
 ### popup {Boolean}
 
-If set to true, shows a popup when trying to login with a Social or Enterprise IdP. Defaults to `false`. When a `callback`, `popup` is automatically set to `true`.
+If set to true, shows a popup when trying to login with a Social or Enterprise IdP. For more information, [read this](https://github.com/auth0/lock/wiki/Authentication-Modes#popup-mode). Defaults to `true` when a `callback` is set, otherwise `false`.
 
 ```js
 lock.show({
   popup: true
+});
+
+lock.show({}, function(err, profile) {
+  // Popup automatically set to true in this case
 });
 ```
 
@@ -330,7 +334,7 @@ lock.show({
 
 ### callbackURL {String}
 
-The url auth0 will redirect back after authentication.
+The url auth0 will redirect back after authentication. If not set, it defaults to `location.href`. If you don't set `callbackURL`, [responseType](#responsetype-boolean) will default to `token`.
 
 ```js
 lock.show({
@@ -340,7 +344,7 @@ lock.show({
 
 ### responseType {Boolean}
 
-Should be set to `token` for *Single Page Applications*, otherwise `code`. Defaults to `code`.
+Should be set to `token` for *Single Page Applications*, otherwise `code`. Defaults to `token` if `callbackURL` is __not__ set, `popup` mode is set to true or if a `callback` is supplied. Otherwise, it'll be `code`.
 
 ```js
 lock.show({
@@ -360,7 +364,7 @@ lock.show({
 
 ### authParams {Object}
 
-You can send parameters when starting a login by adding them to the options object. The example below adds a `state` parameter with a value equal to `foo`.
+You can send parameters when starting a login by adding them to the options object. The example below adds a `state` parameter with a value equal to `foo`. [Read here](/Sending-authentication-parameters) to learn more about what `authParams` can be set.
 
 ```js
 lock.show({
