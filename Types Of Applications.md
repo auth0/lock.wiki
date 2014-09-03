@@ -51,11 +51,11 @@ if (hash) {
 lock.show();
 ````
 
-To learn more about `parseHash` plase [read this](/Authentication-Modes#redirect-mode)
+To learn more about `parseHash` please [read this](/Authentication-Modes#redirect-mode).
 
 ## Regular Webapp
 
-When you're doing a Regular web app, you need that after a succesful login through Auth0, your app is redirected to a callback endpoint that you've created in your server. That callback endpoint will receive the `code` from Auth0 which must then [be exchanged for an `access_token` to get the user information](https://docs.auth0.com/protocols#4).
+When you're doing a Regular web app, you need that after a successful login through Auth0, your app is redirected to a callback endpoint that you've created in your server. That callback endpoint will receive the `code` from Auth0 which must then [be exchanged for an `access_token` to get the user information](https://docs.auth0.com/protocols#4).
 
 This means that in this case, only [redirect mode](/Authentication-Modes#redirect-mode) makes sense.
 
