@@ -54,7 +54,7 @@ Some parameter names have changed:
 | `enableReturnUserExperience `  | `rememberLastLogin` |   |
 | `username_style` |  `usernameStyle` |   | 
 | `userPwdConnectionName` |  `defaultUserPasswordConnection` |   |
-
+| `callbackOnLocationHash` | [`responseType`](https://github.com/auth0/lock/wiki/Auth0Lock-customization#responsetype-boolean) | `responseType` can be either `token` (`callbackOnLocation: true`) or `code` (`callbackOnLocation: false`) |
 For more information, check [Auth0 Lock Customization](https://github.com/auth0/lock/wiki/Auth0Lock-customization) section.
 
 ## Events
