@@ -39,6 +39,13 @@ lock.show({
   connections: ['facebook', 'google-oauth2', 'twitter', 'Username-Password-Authentication']
 });
 ```
+Some parameter names have changed: `enableReturnUserExperience ` has been renamed to `rememberLastLogin`.
+
+| Widget Name  | Lock Name  | Comments |
+|---|---|---|
+|   |   |   |
+|   |   |   | 
+|   |   |   |
 
 For more information, check [Auth0 Lock Customization](https://github.com/auth0/lock/wiki/Auth0Lock-customization) section.
 
