@@ -28,7 +28,12 @@ So for instance, if you had:
 
 ```js
 widget.signin({
-  connections: ['facebook', 'google-oauth2', 'twitter', 'Username-Password-Authentication']
+  connections: [
+    'facebook',
+    'google-oauth2',
+    'twitter',
+    'Username-Password-Authentication'
+  ]
 });
 ```
 
@@ -36,7 +41,12 @@ In Auth0 Lock would be:
 
 ```js
 lock.show({
-  connections: ['facebook', 'google-oauth2', 'twitter', 'Username-Password-Authentication']
+  connections: [
+    'facebook',
+    'google-oauth2',
+    'twitter',
+    'Username-Password-Authentication'
+  ]
 });
 ```
 Some parameter names have changed:
