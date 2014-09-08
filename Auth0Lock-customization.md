@@ -40,7 +40,7 @@ lock.showReset(options);
 
 **For authentication setup**:
 - [callbackURL](#callbackurl-string)
-- [responseType](#responsetype-boolean)
+- [responseType](#responsetype-string)
 - [forceJSONP](#forcejsonp-boolean)
 - [authParams](#authparams-object)
 - [sso](#sso-boolean)
@@ -342,7 +342,7 @@ lock.show({
 });
 ```
 
-### responseType {Boolean}
+### responseType {String}
 
 Should be set to `token` for *Single Page Applications*, otherwise `code`. Defaults to `token` if `callbackURL` is __not__ set, `popup` mode is set to true or if a `callback` is supplied. Otherwise, it'll be `code`.
 
