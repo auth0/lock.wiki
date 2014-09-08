@@ -54,8 +54,8 @@ Some parameter names have changed:
 | `enableReturnUserExperience `  | `rememberLastLogin` |
 | `username_style` |  `usernameStyle` |
 | `userPwdConnectionName` |  `defaultUserPasswordConnection` |
-| `callbackOnLocationHash` | [`responseType`][responseType] ([1][response-type-ref]) |
-| `showIcon` | Removed from API options ([2][show-icon-ref]) |
+| `callbackOnLocationHash` | [`responseType`][responseType] ([1](#response-type-ref)) |
+| `showIcon` | Removed from API options ([2](#show-icon-ref)) |
 
  * <a name="response-type-ref"></a> (1) [`responseType`][responseType] can be either `token` (`callbackOnLocation: true`) or `code` (`callbackOnLocation: false`).
  * <a name="show-icon-ref"></a> (2) `showIcon` argument has been removed. If [`icon`][icon] property is provided it will be immediately displayed. Otherwise, if you want to remove default icon badge, the recommended way is by [customizing css](https://github.com/auth0/lock/wiki/UI-Customization).
@@ -72,7 +72,3 @@ For more information about events, check [Auth0 Lock Events](https://github.com/
 <!-- Links -->
 [responseType]: https://github.com/auth0/lock/wiki/Auth0Lock-customization#responsetype-boolean
 [icon]: https://github.com/auth0/lock/wiki/Auth0Lock-customization#icon-string
-
-<!-- Table links -->
-[response-type-ref]: #response-type-ref
-[show-icon-ref]: #show-icon-ref
