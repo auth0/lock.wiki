@@ -1,0 +1,52 @@
+> **Warning:** This section is currently being edited.
+
+This guide will walk you through the needed changes to migrate from Auth0 Widget to Auth0 Lock.
+
+## Initialization
+
+In Widget:
+```js
+  var widget = new Auth0Widget({
+    domain:         'your-domain.auth0.com',
+    clientID:       'YOUR_CLIENT_ID',
+    callbackURL:    'http://localhost/dummy'
+  });
+```
+
+Now becomes in Auth0 Lock:
+```js
+  var lock = new Auth0Lock('YOUR_CLIENT_ID', 'your-domain.auth0.com');
+```
+
+For more information (for instance, `cdn` and `assetsUrl`parameters), check [Auth0 Lock Initialization](https://github.com/auth0/lock/wiki/Auth0Lock-initialization) section.
+
+## `show` method parameters
+
+`signin` method is now called `showSignin` (also can be invoked by using `show`). Same applies to `signup` (`showSignup`) and `reset` (`showReset`). 
+
+So for instance, if you had:
+
+```js
+widget.signin({
+  connections: ['facebook', 'google-oauth2', 'twitter', 'Username-Password-Authentication', 'fabrikam.com'],
+  connection_scopes: { 
+    'facebook': ['public_profile', 'user_friends'],
+    'google-oauth2': ['https://www.googleapis.com/auth/orkut'],
+    // none for twitter
+  }
+});
+```
+
+In Auth0 Lock would be:
+
+```js
+widget.show({
+  connections: ['facebook', 'google-oauth2', 'twitter', 'Username-Password-Authentication']
+});
+```
+
+For more information, check [Auth0 Lock Customization](https://github.com/auth0/lock/wiki/Auth0Lock-customization) section.
+
+## Events
+
+**TODO**: Write me
