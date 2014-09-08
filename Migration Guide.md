@@ -28,12 +28,7 @@ So for instance, if you had:
 
 ```js
 widget.signin({
-  connections: ['facebook', 'google-oauth2', 'twitter', 'Username-Password-Authentication', 'fabrikam.com'],
-  connection_scopes: { 
-    'facebook': ['public_profile', 'user_friends'],
-    'google-oauth2': ['https://www.googleapis.com/auth/orkut'],
-    // none for twitter
-  }
+  connections: ['facebook', 'google-oauth2', 'twitter', 'Username-Password-Authentication']
 });
 ```
 
