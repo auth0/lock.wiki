@@ -57,8 +57,8 @@ Some parameter names have changed:
 | `callbackOnLocationHash` | [`responseType`][responseType] <sup>[1](#response-type-ref)</sup> |
 | `showIcon` | Removed from API options <sup>[2](#show-icon-ref)</sup> |
 
- * <a name="response-type-ref"></a> (1) [`responseType`][responseType] can be either `token` (`callbackOnLocation: true`) or `code` (`callbackOnLocation: false`).
- * <a name="show-icon-ref"></a> (2) `showIcon` argument has been removed. If [`icon`][icon] property is provided it will be immediately displayed. Otherwise, if you want to remove default icon badge, the recommended way is by [customizing css](https://github.com/auth0/lock/wiki/UI-Customization).
+ * <a name="response-type-ref"></a> <sup>1</sup> [`responseType`][responseType] can be either `token` (`callbackOnLocation: true`) or `code` (`callbackOnLocation: false`).
+ * <a name="show-icon-ref"></a> <sup>2</sup> `showIcon` argument has been removed. If [`icon`][icon] property is provided it will be immediately displayed. Otherwise, if you want to remove default icon badge, the recommended way is by [customizing css](https://github.com/auth0/lock/wiki/UI-Customization).
 
 For more information, check [Auth0 Lock Customization](https://github.com/auth0/lock/wiki/Auth0Lock-customization) section.
 
