@@ -61,4 +61,6 @@ For more information, check [Auth0 Lock Customization](https://github.com/auth0/
 
 ## Events
 
-**TODO**: Write me
+If you were using events on Auth0 Widget, some of the event names have changed. For instance, all the low dash separated events such as `signin_ready` have been replaced with space separated ones: `signin ready`. A complete list of events can be [found here](https://github.com/auth0/lock/wiki/Events#index-of-events).
+
+For more information about events, check [Auth0 Lock Events](https://github.com/auth0/lock/wiki/Events) section.
