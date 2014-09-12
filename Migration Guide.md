@@ -5,17 +5,17 @@ This guide will walk you through the needed changes to migrate from Auth0 Widget
 While with the legacy Widget you had to:
 
 ```js
-  var widget = new Auth0Widget({
-    domain:         'your-domain.auth0.com',
-    clientID:       'YOUR_CLIENT_ID',
-    callbackURL:    'http://localhost/dummy'
-  });
+var widget = new Auth0Widget({
+  domain:         'your-domain.auth0.com',
+  clientID:       'YOUR_CLIENT_ID',
+  callbackURL:    'http://localhost/dummy'
+});
 ```
 
 In the new Auth0Lock it becomes:
 
 ```js
-  var lock = new Auth0Lock('YOUR_CLIENT_ID', 'your-domain.auth0.com');
+var lock = new Auth0Lock('YOUR_CLIENT_ID', 'your-domain.auth0.com');
 ```
 
 For more information about Auth0Lock's initialization, check the [[Auth0Lock Initialization]] section.
