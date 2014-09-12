@@ -2,7 +2,8 @@ This guide will walk you through the needed changes to migrate from Auth0 Widget
 
 ## Initialization
 
-In Widget:
+While with the legacy Widget you had to:
+
 ```js
   var widget = new Auth0Widget({
     domain:         'your-domain.auth0.com',
@@ -11,18 +12,19 @@ In Widget:
   });
 ```
 
-Now becomes in Auth0 Lock:
+In the new Auth0Lock it becomes:
+
 ```js
   var lock = new Auth0Lock('YOUR_CLIENT_ID', 'your-domain.auth0.com');
 ```
 
-For more information (for instance, `cdn` and `assetsUrl`parameters), check [Auth0 Lock Initialization](https://github.com/auth0/lock/wiki/Auth0Lock-initialization) section.
+For more information about Auth0Lock's initialization, check the [[Auth0Lock Initialization]] section.
 
-## `show` method parameters
+## .show() method parameters
 
-`signin` method is now called `showSignin` (also can be invoked by using `show`). Same applies to `signup` (`showSignup`) and `reset` (`showReset`). 
+The legacy `.signin()` method has been renamed to `.showSignin()`. Same applies to `.signup()` (`.showSignup()`) and `.reset()` (`.showReset()`). 
 
-So for instance, if you had:
+So for instance, where you used to have:
 
 ```js
 widget.signin({
@@ -35,10 +37,10 @@ widget.signin({
 });
 ```
 
-In Auth0 Lock would be:
+In Auth0Lock should be:
 
 ```js
-lock.show({
+lock.showSignin({
   connections: [
     'facebook',
     'google-oauth2',
@@ -47,7 +49,9 @@ lock.show({
   ]
 });
 ```
-Some parameter names have changed:
+> Checkout the [API documentation][api-readme-url] section in the [README][readme-url]
+
+Some of the customization parameters have also changed:
 
 | Widget Name  | Lock Name  |
 |---|---|
@@ -60,7 +64,7 @@ Some parameter names have changed:
  * <a name="response-type-ref"></a> <sup>1</sup> [`responseType`][responseType] can be either `token` (`callbackOnLocation: true`) or `code` (`callbackOnLocation: false`).
  * <a name="show-icon-ref"></a> <sup>2</sup> `showIcon` argument has been removed. If [`icon`][icon] property is provided it will be immediately displayed. Otherwise, if you want to remove default icon badge, the recommended way is by [customizing css](https://github.com/auth0/lock/wiki/UI-Customization).
 
-For more information, check [Auth0 Lock Customization](https://github.com/auth0/lock/wiki/Auth0Lock-customization) section.
+For more information, check the [[Auth0Lock Customization]] section.
 
 ## Events
 
@@ -70,5 +74,7 @@ For more information about events, check [Auth0 Lock Events](https://github.com/
 
 
 <!-- Links -->
+[readme-url]: https://github.com/auth0/lock#auth0-lock
+[api-readme-url]: https://github.com/auth0/lock#api
 [responseType]: https://github.com/auth0/lock/wiki/Auth0Lock-customization#responsetype-boolean
 [icon]: https://github.com/auth0/lock/wiki/Auth0Lock-customization#icon-string
