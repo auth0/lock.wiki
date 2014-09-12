@@ -65,6 +65,6 @@ This means that in this case, only [redirect mode](/Authentication-Modes#redirec
 var lock = new Auth0Lock('dsa7d77dsa7d7', 'mine.auth0.com');
 
 lock.show({
-  callbackUrl: 'http://myUrl.com/auth/callback'
+  callbackURL: 'http://myUrl.com/auth/callback'
 });
 ````
