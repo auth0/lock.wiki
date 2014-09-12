@@ -20,9 +20,9 @@ In the new Auth0Lock it becomes:
 
 For more information about Auth0Lock's initialization, check the [[Auth0Lock Initialization]] section.
 
-## .show() method parameters
+## Customization
 
-The legacy `.signin()` method has been renamed to `.showSignin()`. Same applies to `.signup()` (`.showSignup()`) and `.reset()` (`.showReset()`). 
+The legacy `.signin()` method has been renamed to `.showSignin()`. Same applies to `.signup()` as `.showSignup()` and `.reset()` as `.showReset()`. There is also a `.show()` method which uses account's default settings.
 
 So for instance, where you used to have:
 
@@ -51,20 +51,22 @@ lock.showSignin({
 ```
 > Checkout the [API documentation][api-readme-url] section in the [README][readme-url]
 
-Some of the customization parameters have also changed:
+Some of the customization parameters have also changed. You may want to check the [[Auth0Lock Customization]] section for a detailed specification on each allowed option.
 
-| Widget Name  | Lock Name  |
-|---|---|
-| `enableReturnUserExperience `  | `rememberLastLogin` |
-| `username_style` |  `usernameStyle` |
-| `userPwdConnectionName` |  `defaultUserPasswordConnection` |
-| `callbackOnLocationHash` | [`responseType`][responseType] <sup>[1](#response-type-ref)</sup> |
+We will list here the breaking changes:
+
+| Widget Name  | Lock Name |
+|--------------|-----------|
+| `enableReturnUserExperience ` | `rememberLastLogin` |
+| `username_style` | `usernameStyle` |
+| `userPwdConnectionName` | `defaultUserPasswordConnection` |
+| `callbackOnLocationHash` | `responseType` <sup>[1](#response-type-ref)</sup> |
 | `showIcon` | Removed from API options <sup>[2](#show-icon-ref)</sup> |
 
- * <a name="response-type-ref"></a> <sup>1</sup> [`responseType`][responseType] can be either `token` (`callbackOnLocation: true`) or `code` (`callbackOnLocation: false`).
- * <a name="show-icon-ref"></a> <sup>2</sup> `showIcon` argument has been removed. If [`icon`][icon] property is provided it will be immediately displayed. Otherwise, if you want to remove default icon badge, the recommended way is by [customizing css](https://github.com/auth0/lock/wiki/UI-Customization).
 
-For more information, check the [[Auth0Lock Customization]] section.
+ * <a name="response-type-ref"></a> <sup>1</sup>: [`responseType`][responseType] can be either `token` (`callbackOnLocation: true`) or `code` (`callbackOnLocation: false`).
+ * <a name="show-icon-ref"></a> <sup>2</sup>: The `showIcon` option has been removed. When [`icon`][icon] property is provided it will be immediately displayed. In case you'd like to hide the default icon badge, the recommended way is by CSS customization. Check our [[UI customization]] page for that.
+
 
 ## Events
 
