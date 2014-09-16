@@ -410,6 +410,8 @@ Default: `true`
 
 In `show`, `showSignin` and `showSignup` methods, when user types their email, their associated gravatar picture is displayed in the Lock header.
 
+![][gravatar-image]
+
 
 
 [connections-image]: https://cloudup.com/c5lcry6Cj9C+
@@ -427,3 +429,4 @@ In `show`, `showSignin` and `showSignup` methods, when user types their email, t
 [windowopen-link]: https://developer.mozilla.org/en-US/docs/Web/API/Window.open#Position_and_size_features
 [popupoptions-image]: https://cloudup.com/cqvq_Gz5VUZ+
 [i18n-link]: https://github.com/auth0/lock/tree/master/i18n
+[gravatar-image]: https://cldup.com/yt3vJ2UQzq.png
