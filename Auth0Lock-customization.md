@@ -20,23 +20,24 @@ lock.showReset(options);
 #### Table of Contents
 
 **For display customization**:
-- [connections](#connections-array)
-- [dict](#dict-stringobject)
-- [container](#container-string)
-- [icon](#icon-string)
 - [closable](#closable-boolean)
-- [socialBigButtons](#socialbigbuttons-boolean)
-- [focusInput](#focusinput-boolean)
-- [usernameStyle](#usernamestyle-string)
-- [disableSignupAction](#disablesignupaction-boolean)
-- [signupLink](#signuplink-string)
-- [disableResetAction](#disableresetaction-boolean)
-- [resetLink](#resetlink-string)
-- [popup](#popup-boolean)
-- [popupOptions](#popupoptions-object)
-- [rememberLastLogin](#rememberlastlogin-boolean)
-- [integratedWindowsLogin](#integratedwindowslogin-boolean)
+- [connections](#connections-array)
+- [container](#container-string)
 - [defaultUserPasswordConnection](#defaultuserpasswordconnection-string)
+- [dict](#dict-stringobject)
+- [disableResetAction](#disableresetaction-boolean)
+- [disableSignupAction](#disablesignupaction-boolean)
+- [focusInput](#focusinput-boolean)
+- [gravatar](#gravatar-boolean)
+- [icon](#icon-string)
+- [integratedWindowsLogin](#integratedwindowslogin-boolean)
+- [popupOptions](#popupoptions-object)
+- [popup](#popup-boolean)
+- [rememberLastLogin](#rememberlastlogin-boolean)
+- [resetLink](#resetlink-string)
+- [signupLink](#signuplink-string)
+- [socialBigButtons](#socialbigbuttons-boolean)
+- [usernameStyle](#usernamestyle-string)
 
 **For authentication setup**:
 - [callbackURL](#callbackurl-string)
@@ -402,6 +403,13 @@ Set the `show` mode for the display. Allowed values are `signin`, `signup` and `
 ### popupCallback {Function}
 
 Internally set from `callback` parameter
+
+### gravatar {Boolean}
+
+Default: `true`
+
+In `show`, `showSignin` and `showSignup` methods, when user types their email, their associated gravatar picture is displayed in the Lock header.
+
 
 
 [connections-image]: https://cloudup.com/c5lcry6Cj9C+
