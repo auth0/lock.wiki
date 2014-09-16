@@ -199,6 +199,14 @@ lock.show({
 
 ![][username-image]
 
+### gravatar {Boolean}
+
+Default: `true`
+
+In `show`, `showSignin` and `showSignup` methods, when user types their email, their associated gravatar picture is displayed in the Lock header.
+
+![][gravatar-image]
+
 ### disableSignupAction {Boolean}
 
 Hides the Signup button. Defaults to `true` on `show*()` options and `false` on `.show`.
@@ -403,14 +411,6 @@ Set the `show` mode for the display. Allowed values are `signin`, `signup` and `
 ### popupCallback {Function}
 
 Internally set from `callback` parameter
-
-### gravatar {Boolean}
-
-Default: `true`
-
-In `show`, `showSignin` and `showSignup` methods, when user types their email, their associated gravatar picture is displayed in the Lock header.
-
-![][gravatar-image]
 
 
 
