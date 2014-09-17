@@ -20,24 +20,25 @@ lock.showReset(options);
 #### Table of Contents
 
 **For display customization**:
-- [closable](#closable-boolean)
+**For display customization**:
 - [connections](#connections-array)
-- [container](#container-string)
-- [defaultUserPasswordConnection](#defaultuserpasswordconnection-string)
 - [dict](#dict-stringobject)
-- [disableResetAction](#disableresetaction-boolean)
-- [disableSignupAction](#disablesignupaction-boolean)
-- [focusInput](#focusinput-boolean)
-- [gravatar](#gravatar-boolean)
+- [container](#container-string)
 - [icon](#icon-string)
-- [integratedWindowsLogin](#integratedwindowslogin-boolean)
-- [popupOptions](#popupoptions-object)
-- [popup](#popup-boolean)
-- [rememberLastLogin](#rememberlastlogin-boolean)
-- [resetLink](#resetlink-string)
-- [signupLink](#signuplink-string)
+- [closable](#closable-boolean)
 - [socialBigButtons](#socialbigbuttons-boolean)
+- [focusInput](#focusinput-boolean)
 - [usernameStyle](#usernamestyle-string)
+- [gravatar](#gravatar-boolean)
+- [disableSignupAction](#disablesignupaction-boolean)
+- [signupLink](#signuplink-string)
+- [disableResetAction](#disableresetaction-boolean)
+- [resetLink](#resetlink-string)
+- [popup](#popup-boolean)
+- [popupOptions](#popupoptions-object)
+- [rememberLastLogin](#rememberlastlogin-boolean)
+- [integratedWindowsLogin](#integratedwindowslogin-boolean)
+- [defaultUserPasswordConnection](#defaultuserpasswordconnection-string)
 
 **For authentication setup**:
 - [callbackURL](#callbackurl-string)
