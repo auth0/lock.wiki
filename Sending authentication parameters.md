@@ -19,10 +19,8 @@ We support sending arbitrary parameters like this:
 lock.show({
   // ... other options ...
   authParams: {
-    // ... supported params ...
-    scope: 'open id',
-    // ... and custom ...
-    access_type: 'offline'
+    access_type: 'offline',
+    my_arbitrary_param: 'fooo'
   }
 });
 ```
