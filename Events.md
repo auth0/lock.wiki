@@ -32,3 +32,10 @@ lock.removeListener('signin ready', signinHandlerFn);
 - `kerberos ready`: Triggers when integrated windows authentication mode is displayed.
 - `loading ready`: Triggers when loading mode is displayed.
 - `client initialized`: (**internal only**)Triggers when `clientID`'s config data is fetched and loaded.
+
+## Internals (use at your own risk)
+
+- `shown icon`: Triggered when Lock icon or gravatar image has been shown.
+- `hide icon`: Triggered when Lock icon or gravatar image has been hidden.
+- `shown avatar`: Triggered when Lock avatar has been shown.
+- `hide icon`: Triggered when Lock avatar has been hidden.
