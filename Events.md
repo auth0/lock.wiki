@@ -24,6 +24,7 @@ lock.removeListener('signin ready', signinHandlerFn);
 
 - `shown`: Triggers when the Lock early opens.
 - `ready`: Triggers when the Lock is ready for user interaction.
+- `hidden`: Triggers when Lock has hidden.
 - `signin ready`: Triggers when signin mode view is displayed.
 - `signup ready`: Triggers when signup mode is displayed.
 - `reset ready`: Triggers when reset mode is displayed.
