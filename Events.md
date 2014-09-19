@@ -1,7 +1,7 @@
 ## API syntax
 
 ```js
-var lock = new Auth0Locl(clientID, domain).
+var lock = new Auth0Lock(clientID, domain).
 
 // called every time triggered
 lock.on('signin ready', function() {
