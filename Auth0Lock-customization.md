@@ -20,7 +20,6 @@ lock.showReset(options);
 #### Table of Contents
 
 **For display customization**:
-**For display customization**:
 - [connections](#connections-array)
 - [dict](#dict-stringobject)
 - [container](#container-string)
