@@ -35,7 +35,7 @@ lock.removeListener('signin ready', signinHandlerFn);
 
 ## Internals (use at your own risk)
 
-- `shown icon`: Triggered when Lock icon or gravatar image has been shown.
-- `hide icon`: Triggered when Lock icon or gravatar image has been hidden.
-- `shown avatar`: Triggered when Lock avatar has been shown.
-- `hide icon`: Triggered when Lock avatar has been hidden.
+- `icon shown`: Triggered when Lock icon or gravatar image has been shown.
+- `icon hidden`: Triggered when Lock icon or gravatar image has been hidden.
+- `avatar shown`: Triggered when Lock avatar has been shown.
+- `icon hidden`: Triggered when Lock avatar has been hidden.
