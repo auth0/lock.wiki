@@ -40,7 +40,7 @@ widget.signin({
 });
 ```
 
-In Auth0Lock should be:
+In the new Auth0Lock becomes:
 
 ```js
 lock.showSignin({
