@@ -8,7 +8,7 @@ While with the legacy Widget you had to:
 var widget = new Auth0Widget({
   domain:         'your-domain.auth0.com',
   clientID:       'YOUR_CLIENT_ID',
-  callbackURL:    'your_callback'
+  callbackURL:    'http:://your-domain.com/your_callback'
 });
 ```
 
@@ -17,8 +17,9 @@ In the new Auth0Lock becomes:
 ```js
 var lock = new Auth0Lock('YOUR_CLIENT_ID', 'your-domain.auth0.com');
 ```
+> All other options that used to be passed along on the initialization process have been moved to the display/show action described [below](#customization).
 
-To learn how and when to set the `callbackURL` in Lock please read [this guide](https://github.com/auth0/lock/wiki/Auth0Lock-customization#callbackurl-string)
+To learn how and when to set the `callbackURL` in **Auth0Lock** please read [this guide][callbackurl-link].
 
 For more information about Auth0Lock's initialization, check the [[Auth0Lock Initialization]] section.
 
@@ -61,16 +62,28 @@ You can also follow here the most important breaking changes on namings:
 
 Widget Name                   | Lock Name
 ------------------------------|-------------------------------------------------------
-`enableReturnUserExperience`  | `rememberLastLogin`
-`username_style`              | `usernameStyle`
-`userPwdConnectionName`       | `defaultUserPasswordConnection`
 `callbackOnLocationHash`      | `responseType` <sup>[1](#response-type-ref)</sup>
 `showIcon`                    | Removed from API options <sup>[2](#show-icon-ref)</sup>
-
+`standalone`                  | `closable`
+`_avoidInitialFocus`          | `focusInput`
+`showSignup`                  | `disableSignupAction`
+`showPassword`                | `disableResetAction`
+`forgotLink`                  | `resetLink`
+`chrome`                      | Removed from API options <sup>[3](#chrome-ref)</sup>
+`standalone`                  | `closable`
+`enableReturnUserExperience`  | `rememberLastLogin`
+`enableADRealmDiscovery`      | `integratedWindowsLogin`
+`username_style`              | `usernameStyle`
+`userPwdConnectionName`       | `defaultUserPasswordConnection`
+`extraParams`                 | `authParams`
 
 <a name="response-type-ref"></a> <sup>1</sup>: [`responseType`][responseType] can be either `token` (`callbackOnLocation: true`) or `code` (`callbackOnLocation: false`).
 
 <a name="show-icon-ref"></a> <sup>2</sup>: The `showIcon` option has been removed. When [`icon`][icon] property is provided it will be immediately displayed. In case you'd like to hide the default icon badge, the recommended way is by CSS customization. Check our [[UI customization]] page for that.
+
+<a name="chrome-ref"></a> <sup>3</sup>: The `chrome` option has been removed. In case you'd like to hide the default icon badge, the recommended way is by CSS customization. Check our [[UI customization]] page for that.
+
+> The following options have been moved under `authParams` main property for a matter of semantics: `access_token`, `scope`, `protocol`, `device`, `request_id`, `connection_scopes`, `nonce`, `offline_mode` and `state`.
 
 
 ## Events
@@ -89,3 +102,4 @@ For more information about events, check [Auth0 Lock Events](https://github.com/
 [api-readme-url]: https://github.com/auth0/lock#api
 [responseType]: https://github.com/auth0/lock/wiki/Auth0Lock-customization#responsetype-boolean
 [icon]: https://github.com/auth0/lock/wiki/Auth0Lock-customization#icon-string
+[callbackurl-link]: https://github.com/auth0/lock/wiki/Auth0Lock-customization#callbackurl-string
