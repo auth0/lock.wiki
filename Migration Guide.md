@@ -55,17 +55,18 @@ Some of the customization parameters have also changed. You may want to check th
 
 We will list here the breaking changes:
 
-| Widget Name  | Lock Name |
-|--------------|-----------|
-| `enableReturnUserExperience ` | `rememberLastLogin` |
-| `username_style` | `usernameStyle` |
-| `userPwdConnectionName` | `defaultUserPasswordConnection` |
-| `callbackOnLocationHash` | `responseType` <sup>[1](#response-type-ref)</sup> |
-| `showIcon` | Removed from API options <sup>[2](#show-icon-ref)</sup> |
+Widget Name                   | Lock Name
+------------------------------|-------------------------------------------------------
+`enableReturnUserExperience`  | `rememberLastLogin`
+`username_style`              | `usernameStyle`
+`userPwdConnectionName`       | `defaultUserPasswordConnection`
+`callbackOnLocationHash`      | `responseType` <sup>[1](#response-type-ref)</sup>
+`showIcon`                    | Removed from API options <sup>[2](#show-icon-ref)</sup>
 
 
- * <a name="response-type-ref"></a> <sup>1</sup>: [`responseType`][responseType] can be either `token` (`callbackOnLocation: true`) or `code` (`callbackOnLocation: false`).
- * <a name="show-icon-ref"></a> <sup>2</sup>: The `showIcon` option has been removed. When [`icon`][icon] property is provided it will be immediately displayed. In case you'd like to hide the default icon badge, the recommended way is by CSS customization. Check our [[UI customization]] page for that.
+<a name="response-type-ref"></a> <sup>1</sup>: [`responseType`][responseType] can be either `token` (`callbackOnLocation: true`) or `code` (`callbackOnLocation: false`).
+
+<a name="show-icon-ref"></a> <sup>2</sup>: The `showIcon` option has been removed. When [`icon`][icon] property is provided it will be immediately displayed. In case you'd like to hide the default icon badge, the recommended way is by CSS customization. Check our [[UI customization]] page for that.
 
 
 ## Events
