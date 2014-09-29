@@ -20,7 +20,7 @@ var lock = new Auth0Lock('YOUR_CLIENT_ID', 'your-domain.auth0.com');
 
 For more information about Auth0Lock's initialization, check the [[Auth0Lock Initialization]] section.
 
-## Customization
+## API
 
 The legacy `.signin()` method has been renamed to `.showSignin()`. Same applies to `.signup()` as `.showSignup()` and `.reset()` as `.showReset()`. There is also a `.show()` method which uses account's default settings.
 
@@ -51,9 +51,11 @@ lock.showSignin({
 ```
 > Checkout the [API documentation][api-readme-url] section in the [README][readme-url]
 
-Some of the customization parameters have also changed. You may want to check the [[Auth0Lock Customization]] section for a detailed specification on each allowed option.
+## Customization
 
-We will list here the breaking changes:
+Some of the customization options have been renamed. You can check the [[Auth0Lock Customization]] section for a detailed specification on each allowed option.
+
+You can also follow here the most important breaking changes on namings:
 
 Widget Name                   | Lock Name
 ------------------------------|-------------------------------------------------------
