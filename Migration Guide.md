@@ -8,7 +8,7 @@ While with the legacy Widget you had to:
 var widget = new Auth0Widget({
   domain:         'your-domain.auth0.com',
   clientID:       'YOUR_CLIENT_ID',
-  callbackURL:    'http://localhost/dummy'
+  callbackURL:    'your_callback'
 });
 ```
 
@@ -17,6 +17,8 @@ In the new Auth0Lock becomes:
 ```js
 var lock = new Auth0Lock('YOUR_CLIENT_ID', 'your-domain.auth0.com');
 ```
+
+To learn how and when to set the `callbackURL` in Lock please read [this guide](https://github.com/auth0/lock/wiki/Auth0Lock-customization#callbackurl-string)
 
 For more information about Auth0Lock's initialization, check the [[Auth0Lock Initialization]] section.
 
