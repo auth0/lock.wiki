@@ -22,9 +22,9 @@ For more information about Auth0Lock's initialization, check the [[Auth0Lock Ini
 
 ## API
 
-The legacy `.signin()` method has been renamed to `.showSignin()`. Same applies to `.signup()` as `.showSignup()` and `.reset()` as `.showReset()`. There is also a `.show()` method which uses account's default settings.
+The legacy `.signin()` method has been renamed to `.showSignin()`. Same applies to `.signup()` as `.showSignup()` and `.reset()` as `.showReset()`. There is also a `.show()` method which uses account's default settings to resolve what should be displayed.
 
-So for instance, where you used to have:
+The following example illustrates the main changes:
 
 ```js
 widget.signin({
@@ -49,7 +49,7 @@ lock.showSignin({
   ]
 });
 ```
-> Checkout the [API documentation][api-readme-url] section in the [README][readme-url]
+> Check the [API documentation][api-readme-url] section in the [README][readme-url] for a further walk through this methods.
 
 ## Customization
 
