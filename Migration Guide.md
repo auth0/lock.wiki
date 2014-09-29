@@ -12,7 +12,7 @@ var widget = new Auth0Widget({
 });
 ```
 
-In the new Auth0Lock it becomes:
+In the new Auth0Lock becomes:
 
 ```js
 var lock = new Auth0Lock('YOUR_CLIENT_ID', 'your-domain.auth0.com');
