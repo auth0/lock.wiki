@@ -17,7 +17,7 @@ In the new Auth0Lock becomes:
 ```js
 var lock = new Auth0Lock('YOUR_CLIENT_ID', 'your-domain.auth0.com');
 ```
-> All other options that used to be passed along on the initialization process have been moved to the display/show action described [below](#customization).
+> All other options that used to be passed along on the initialization process have been moved to the [show API](#api).
 
 To learn how and when to set the `callbackURL` in **Auth0Lock** please read [this guide][callbackurl-link].
 
