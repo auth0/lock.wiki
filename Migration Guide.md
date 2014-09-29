@@ -73,7 +73,11 @@ Widget Name                   | Lock Name
 
 ## Events
 
-If you were using events on Auth0 Widget, some of the event names have changed. For instance, all the low dash separated events such as `signin_ready` have been replaced with space separated ones: `signin ready`. A complete list of events can be [found here](https://github.com/auth0/lock/wiki/Events#index-of-events).
+Many of the event names changed. The general rule to apply for the proper handling is to replace the `_` for ` ` (single space).
+
+So, for example if you had `signin_ready` now it is `signin ready`.
+
+Also, the one named `transition_mode` has been deprecated and removed from the list of Events.
 
 For more information about events, check [Auth0 Lock Events](https://github.com/auth0/lock/wiki/Events) section.
 
