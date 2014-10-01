@@ -54,6 +54,26 @@ lock.showSignin({
 ```
 > Check the [API documentation][api-readme-url] section in the [README][readme-url] for a further walk through this methods.
 
+Also, `Auth0Widget` callback order has changed: `onload` widget event has been removed as a callback and added as an event. The callback that was executed when the user has been signed in is now the second argument. For instance, this:
+
+```js
+widget.signin({
+  popup: true
+}, null, function (err, profile) {
+
+});
+```
+
+now is written as:
+
+```js
+lock.showSignin({
+  popup: true
+}, function (err, profile) {
+
+});
+```
+
 ## Customization
 
 Some of the customization options have been renamed. You can check the [[Auth0Lock Customization]] section for a detailed specification on each allowed option.
