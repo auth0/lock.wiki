@@ -10,9 +10,9 @@ In order to be able to get the refresh token, all we need to do is add the scope
 
 ````js
 lock.showSignin({
-  scope: 'openid offline_access',
-  // The following is optional
   authParams: {
+    scope: 'openid offline_access',
+    // The following is optional
     device: 'Chrome browser'
   }
 });
