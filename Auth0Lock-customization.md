@@ -35,6 +35,7 @@ lock.showReset(options);
 - [resetLink](#resetlink-string)
 - [popup](#popup-boolean)
 - [popupOptions](#popupoptions-object)
+- [loginAfterSignup](#loginaftersignup-boolean)
 - [rememberLastLogin](#rememberlastlogin-boolean)
 - [integratedWindowsLogin](#integratedwindowslogin-boolean)
 - [defaultUserPasswordConnection](#defaultuserpasswordconnection-string)
@@ -283,6 +284,20 @@ lock.show({
 ```
 
 ![][popupoptions-image]
+
+### loginAfterSignup {Boolean}
+
+Triggers a sign in call after sign up. Defaults to `true`.
+
+```
+// will sign in user after sign up
+lock.show();
+
+// won't sign in user after sign up
+lock.show({
+  loginAfterSignup: false
+});
+```
 
 ### rememberLastLogin {Boolean}
 
