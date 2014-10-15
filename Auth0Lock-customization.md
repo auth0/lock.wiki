@@ -39,6 +39,7 @@ lock.showReset(options);
 - [rememberLastLogin](#rememberlastlogin-boolean)
 - [integratedWindowsLogin](#integratedwindowslogin-boolean)
 - [defaultUserPasswordConnection](#defaultuserpasswordconnection-string)
+- [defaultADUsernameFromEmailPrefix](#defaultadusernamefromemailprefix-boolean)
 
 **For authentication setup**:
 - [callbackURL](#callbackurl-string)
@@ -356,6 +357,22 @@ lock.show({
 });
 ```
 
+### defaultADUsernameFromEmailPrefix {Boolean}
+
+Resolve the AD placeholder username from the email's prefix. Defaults to `true`.
+
+```js
+// default username from email prefix 
+lock.show();
+
+// does not fill username input
+lock.show({
+  defaultADUsernameFromEmailPrefix: false
+});
+```
+
+![][defaultadusernamefromemailprefix-image]
+
 ### callbackURL {String}
 
 The url auth0 will redirect back after authentication. If not set, it defaults to `location.href`. If you don't set `callbackURL`, [responseType](#responsetype-boolean) will default to `token`.
@@ -445,3 +462,4 @@ Internally set from `callback` parameter
 [popupoptions-image]: https://cloudup.com/cqvq_Gz5VUZ+
 [i18n-link]: https://github.com/auth0/lock/tree/master/i18n
 [gravatar-image]: https://cldup.com/yt3vJ2UQzq.png
+[defaultadusernamefromemailprefix-image]: https://cldup.com/IWdks93Oh5.png
