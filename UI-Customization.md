@@ -40,14 +40,14 @@ Make sure to use the one that fits the best to your use case.
 
 ### Reflex theme
 
-![](https://cldup.com/p1nP0LDr3w.png)
+![](https://cldup.com/ZgOKH8-5g9.png)
 
 - **repo**: https://github.com/auth0/lock-theme-reflex
 - **demo**: https://cdn.auth0.com/widget-theme-reflex/index.html
 
 ### Gradient theme
 
-![](https://cldup.com/ZgOKH8-5g9.png)
+![](https://cldup.com/p1nP0LDr3w.png)
 
 - **repo**: https://github.com/auth0/lock-theme-gradient
 - **demo**: https://cdn.auth0.com/widget-theme-gradient/index.html
