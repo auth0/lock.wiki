@@ -52,4 +52,6 @@ Make sure to use the one that fits the best to your use case.
 - **repo**: https://github.com/auth0/lock-theme-gradient
 - **demo**: https://cdn.auth0.com/widget-theme-gradient/index.html
 
-Send us an screenshot! We would love to see what you can do.
+## Send us an screenshot!
+
+We would love to see what you can do.
