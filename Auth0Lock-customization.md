@@ -40,6 +40,7 @@ lock.showReset(options);
 - [integratedWindowsLogin](#integratedwindowslogin-boolean)
 - [defaultUserPasswordConnection](#defaultuserpasswordconnection-string)
 - [defaultADUsernameFromEmailPrefix](#defaultadusernamefromemailprefix-boolean)
+- [theme](#theme-string)
 
 **For authentication setup**:
 - [callbackURL](#callbackurl-string)
@@ -372,6 +373,21 @@ lock.show({
 ```
 
 ![][defaultadusernamefromemailprefix-image]
+
+### theme {String}
+
+This property allows to change the default `a0-theme-default` class to whatever delivered by this option. The result will be a containing CSS class like `a0-theme-<theme-value>`. The result of this will be a complete style reset of the Lock allowing to set your own theme/styles. Defaults to `default`.
+
+```js
+// Default theme out of the box
+lock.show();
+
+// Theme reset
+lock.show({ theme: false });
+
+// Theme rename to `a0-theme-mycroft`
+lock.show({ theme: 'mycroft' });
+```
 
 ### callbackURL {String}
 
