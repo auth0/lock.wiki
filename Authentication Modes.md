@@ -12,7 +12,7 @@ You can [click here](https://github.com/auth0/lock/wiki/Types-Of-Applications#re
 
 ## Popup Mode
 
-If after you click on the IdP button (Facebook for example), a popup (new tab or window) is openned, it means you're using Popup Mode. In that popup, you'll see that Facebook page is displayed. Once you successfully login to Facebook, the popup will be closed and your WebApp will recognize that the user has been authenticated. The WebApp has **never been redirected to any other page. This means that you won't loose any state in memory that your application had**. This is why we can **handle successful login with a callback** in this case.
+If after you click on the IdP button (Facebook for example), a popup (new tab or window) is openned, it means you're using Popup Mode. In that popup, you'll see that Facebook page is displayed. Once you successfully login to Facebook, the popup will be closed and your WebApp will recognize that the user has been authenticated. The WebApp has **never been redirected to any other page. This means that you won't lose any state in memory that your application had**. This is why we can **handle successful login with a callback** in this case.
 
 ![Widget Popup](https://cloudup.com/cg8u9kVV5Vh+)
 
