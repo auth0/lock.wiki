@@ -391,7 +391,7 @@ lock.show({ theme: 'mycroft' });
 
 ### callbackURL {String}
 
-The url auth0 will redirect back after authentication. If not set, it defaults to `location.href`. If you don't set `callbackURL`, [responseType](#responsetype-boolean) will default to `token`.
+The url auth0 will redirect back after authentication. If not set, it defaults to `location.href`. If you don't set `callbackURL`, [responseType](#responsetype-string) will default to `token`.
 
 ```js
 lock.show({
