@@ -57,3 +57,9 @@ lock.show({
 ```
   
 > The values for each scope are not transformed in any way. They must match exactly the values recognized by each identity provider.
+
+### sso {boolean}
+
+If `popup: true` is enabled, a popup is created in which the authentication takes place. In addition, it sets the SSO cookie and prompts for a multifactor authentication code, if enabled. 
+
+> Warning: Failing to set this to true will result in multifactor authentication not working correctly.
