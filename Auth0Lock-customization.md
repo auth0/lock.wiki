@@ -436,7 +436,9 @@ lock.show({
 
 ### sso {Boolean}
 
-Sets a cookie used for single sign on. This only applies to Database Connections when using `popup: true`. The cookie will be used later to allow `rememberLastLogin` display the **Last time you signed in with ...** message.
+Sets a cookie used for single sign on. The cookie will be used later to allow `rememberLastLogin` display the **Last time you signed in with ...** message. This only applies to Database Connections when using `popup: true` and fires a popup where authentication takes place. Last but not least, it prompts for a multifactor authentication code, if enabled. 
+
+> Warning: Failing to set this to true will result in multifactor authentication not working correctly.
 
 ```js
 lock.show({
