@@ -6,7 +6,7 @@ You can use Auth0 Lock with both Single Page Apps and with Regular WebApps. In t
 
 When you're using a Single Page App, you need that after a successful login through Auth0, you get the `id_token` ([JWT](http://docs.auth0.com/jwt)) with which you can then call your API. When you want to use [this workflow](https://docs.auth0.com/sequence-diagrams), the `responseType` is then a `token`.
 
-Lock can work in [2 Authentication modes: Redirect and Popup](/Authentication-Modes).
+Lock can work in [[2 Authentication modes: Redirect and Popup|Authentication-Modes]].
 
 ### Popup Mode
 
