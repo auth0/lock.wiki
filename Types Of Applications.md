@@ -51,7 +51,7 @@ if (hash) {
 lock.show();
 ````
 
-To learn more about `parseHash` please [read this](/Authentication-Modes#redirect-mode).
+To learn more about `parseHash` please [read this](https://github.com/auth0/auth0.js#redirect-mode).
 
 ## Regular Webapp
 
@@ -61,10 +61,10 @@ This means that in this case, only [redirect mode](/Authentication-Modes#redirec
 
 ### Redirect mode
 
-````js
+```js
 var lock = new Auth0Lock('dsa7d77dsa7d7', 'mine.auth0.com');
 
 lock.show({
   callbackURL: 'http://myUrl.com/auth/callback'
 });
-````
+```
