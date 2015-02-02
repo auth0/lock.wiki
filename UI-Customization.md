@@ -32,7 +32,7 @@ widget.on('signin ready', function() {
 });
 ```
 
-Here is a fiddle to play around with it
+Here is a fiddle to play around with it <http://jsfiddle.net/auth0/2qws7nqz/>
 
 ### Order of definition
 
