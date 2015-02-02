@@ -32,6 +32,8 @@ widget.on('signin ready', function() {
 });
 ```
 
+Here is a fiddle to play around with it
+
 ### Order of definition
 
 Auth0 Lock inserts it's CSS definitions in the `head` node of the HTML Document and it does at the very last. So, in order to override the Lock's main styles you must insert your CSS in the `body` node, right after the `<script>` tag definition for the Auth0 Lock inclusion:
