@@ -23,7 +23,7 @@ This code adds a new button to the widget. Since the widget runs as part of the 
 ![](https://cdn.auth0.com/img/lock-add-btn.png)
 
 ```js
-widget.on('signin ready', function() {
+widget.once('signin ready', function() {
     var link = $('<a class="a0-zocial a0-sharepoint" href="#"><span>Login with SharePoint</span></a>');
     link.appendTo('.a0-iconlist');
     link.on('click', function() {
