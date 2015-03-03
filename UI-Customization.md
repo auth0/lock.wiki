@@ -34,6 +34,20 @@ widget.once('signin ready', function() {
 
 Here is a fiddle to play around with it <http://jsfiddle.net/auth0/2qws7nqz/>
 
+### Automatically logging in with "Windows Authentication"
+
+When Kerberos is available you can automatically trigger Windows Authentication. As a result the user will immediately be authenticated without having to click the **windows authentication** button.
+
+![](https://cdn.auth0.com/docs/img/windows-auth-button.png)
+
+```js
+lock.getClient().getSSOData(true, function (err, ssoData) {
+    if (!err && ssoData && ssoData.connection) {
+        lock.getClient().login({ connection: ssoData.connection });
+    }
+});
+```
+
 ### Order of definition
 
 Auth0 Lock inserts it's CSS definitions in the `head` node of the HTML Document and it does at the very last. So, in order to override the Lock's main styles you must insert your CSS in the `body` node, right after the `<script>` tag definition for the Auth0 Lock inclusion:
