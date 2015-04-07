@@ -5,7 +5,7 @@ var lock = new Auth0Lock(clientID, domain).
 
 // called every time triggered
 lock.on('signin ready', function() {
-  // singin mode is displayed
+  // signin mode is displayed
 });
 
 // called only once
@@ -14,7 +14,7 @@ lock.once('signup ready', function() {
 });
 
 // remove all listener handlers for `event`
-lock.removeAllListeners('singin ready');
+lock.removeAllListeners('signin ready');
 
 // remove just the following handler
 lock.removeListener('signin ready', signinHandlerFn);
