@@ -56,7 +56,7 @@ Array of connections that will be used for the `signin|signup|reset` actions. De
 // The following will only display
 // username and password signin form
 lock.show({
-  connections: ['Username-Password-Database-Connection']
+  connections: ['Username-Password-Authentication']
 });
 
 // ... social connections only
