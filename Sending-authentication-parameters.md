@@ -31,11 +31,19 @@ lock.show({
 ## Supported parameters
 ### scope {string}
 
+```js
+lock.show({
+  authParams: {
+    scope: 'openid email user_metadata app_metadata picture'
+  }
+});
+```
+
 There are different values supported for scope:
 
-* `scope: 'openid'`: _(default)_ It will return, not only the `access_token`, but also an `id_token` which is a Json Web Token (JWT). The JWT will only contain the user id (sub claim).
+* `scope: 'openid'`: _(default)_ It will return not only the `access_token`, but also an `id_token` which is a JSON Web Token (JWT). The JWT will only contain the user ID (`sub` claim).
 * `scope: 'openid profile'`: If you want the entire user profile to be part of the `id_token`.
-* `scope: 'openid {attr1} {attr2} {attrN}'`: If you want only specific user's attributes to be part of the `id_token` (For example: `scope: 'openid name email picture'`).
+* `scope: 'openid {attr1} {attr2} {attrN}'`: If you want only specific user attributes to be part of the `id_token` (For example: `scope: 'openid name email picture'`).
 
 ### connection_scopes {Object}
 
