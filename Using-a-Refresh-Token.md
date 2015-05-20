@@ -18,6 +18,18 @@ lock.showSignin({
 });
 ````
 
+If using popup mode, use the `refresh_token` returned in the callback:
+
+```js
+lock.showSignin({
+  authParams: {
+    scope: 'openid offline_access'
+  }
+}, function (err, profile, id_token, access_token, state, refresh_token) {
+  // store refresh_token
+});
+```
+
 ### 2. Using the refreshToken
 
 Now, you can use the `refreshToken` to get a new JWT whenever you want:
