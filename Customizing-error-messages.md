@@ -1,2 +1,2 @@
 # CONTENT MOVED
-This content has moved to https://auth0.com/docs/libraries/lock/customizating-error-messages
+This content has moved to https://auth0.com/docs/libraries/lock/customizing-error-messages
